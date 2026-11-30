@@ -120,6 +120,26 @@
     ]
   },
   {
+    "id": "zinc",
+    "featured": true,
+    "category": "nutrition",
+    "categoryName": "營養",
+    "subTag": "微量元素 × 精準檢驗",
+    "date": "2026.11.30",
+    "readTime": "閱讀時間約 5 分鐘",
+    "title": "孩子挑食、長不高竟然與「缺鋅」有關？解析鋅與生長發育、鋅銅抗衡、每日攝取量與抽血正常範圍",
+    "summary": "礦物質鋅是啟動成長板細胞分裂與生長激素受體反應的關鍵輔因子。缺鋅不僅會食慾不振、免疫力下降，更會拖慢身高增速！本文完整解析缺鋅警訊、高劑量補鋅的「鋅銅抗衡」風險、日常高鋅食物清單、國健署建議攝取量與驗血正常參考範圍。",
+    "hashtags": "#礦物質鋅 #鋅銅抗衡 #成長血液檢測",
+    "url": "articles/zinc.html",
+    "highlightBoxTitle": "礦物質鋅關鍵重點",
+    "highlightItems": [
+      "參與生長板分裂與 IGF-1 反應",
+      "警惕高劑量補鋅引發鋅銅抗衡",
+      "牡蠣紅肉與堅果天然食補",
+      "先驗血確認缺乏再精準補充"
+    ]
+  },
+  {
     "id": "vitamin_d",
     "featured": true,
     "category": "nutrition",
