@@ -1,5 +1,25 @@
 [
   {
+    "id": "deep-sleep-growth-rhythm",
+    "featured": false,
+    "category": "sleep",
+    "categoryName": "深層睡眠科學",
+    "subTag": "睡眠科學 × 生長節律",
+    "date": "2026.12.03",
+    "readTime": "閱讀時間約 4 分鐘",
+    "title": "孩子晚睡、淺眠怎麼辦？揭密「核心體溫調節」與酵母甘胺酸的深層熟睡機制",
+    "summary": "進入深層睡眠的必要條件是核心體溫下降。深入解析酵母甘胺酸（S-Glycine）如何透過末梢血管擴張散熱、生物螯合緩釋吸收與天然 B6、鎂輔因子協同，幫助青少年與高壓族群優化慢波睡眠結構。",
+    "hashtags": "#深層睡眠 #酵母甘胺酸 #核心體溫調節",
+    "url": "articles/deep-sleep-growth-rhythm.html",
+    "highlightBoxTitle": "酵母甘胺酸深睡 4 大科學機制",
+    "highlightItems": [
+      "核心體溫下降散熱",
+      "生物螯合緩釋吸收",
+      "B6與鎂輔因子協同",
+      "優化慢波睡眠SWS"
+    ]
+  },
+  {
     "id": "calcium-is-not-enough",
     "featured": true,
     "category": "synergy",
@@ -13,10 +33,10 @@
     "url": "articles/calcium-is-not-enough.html",
     "highlightBoxTitle": "骨骼發育 4 大協同拼圖",
     "highlightItems": [
-      "🦴 高吸收鈣 + 鎂",
-      "☀️ 維生素 D + K2",
-      "💤 離胺酸 / 色胺酸",
-      "🌱 NDS® 酵母載體"
+      "高吸收鈣 + 鎂",
+      "維生素 D + K2",
+      "離胺酸 / 色胺酸",
+      "NDS® 酵母載體"
     ]
   }
 ]
