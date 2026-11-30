@@ -4,24 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <title>只補鈣就夠了嗎？成長是一場「團隊合作」，解析骨骼發育的關鍵協同營養素 | 劍橋博士基因檢驗</title>
-    <meta name="description" content="每天喝牛奶、吃鈣片，為什麼成長曲線還是停滯？因為缺乏維生素 D、K2 與鎂的協同導航，單方鈣質難以精準沉積。帶您看懂如何透過專利 NDS® 全生物酵母載體，打造完整無負擔的成長配方。">
-    <meta name="keywords" content="只補鈣就夠了嗎, 骨骼發育, NDS全生物酵母載體, 鈣鎂DK2, 協同營養, 健曜國際">
-
-    <!-- GitHub Actions 自動化總覽頁讀取標籤 (請勿刪除) -->
-    <meta name="article:category" content="synergy">
-    <meta name="article:categoryName" content="協同營養與骨骼">
-    <meta name="article:subTag" content="觀念破除 × 協同營養">
-    <meta name="article:date" content="2026.11.30">
-    <meta name="article:readTime" content="閱讀時間約 4 分鐘">
-    <meta name="article:hashtags" content="#全食物型態 #鈣鎂DK2 #NDS酵母">
-    <meta name="article:featured" content="true">
-    <meta name="article:highlightTitle" content="骨骼發育 4 大協同拼圖">
-    <meta name="article:highlightItems" content="高吸收鈣 + 鎂|維生素 D + K2|離胺酸 / 色胺酸|NDS® 酵母載體">
+    <title>成長科學專欄 | 專業團隊科學知識庫 | 劍橋博士基因檢驗</title>
+    <meta name="description" content="成長從來不是靠單一營養就能達成，而是需要綜合、完整的科學配方。健曜國際專業團隊為家長解析骨骼發育、深層睡眠路徑、全食物酵母載體與分齡營養策略。">
+    <meta name="keywords" content="成長科學專欄, 健曜國際, NDS酵母, 全食物營養, 骨骼發育, 深層睡眠, 協同營養">
 
     <link rel="icon" href="https://www.genewellness.com.tw/favicon.ico" type="image/x-icon">
     <link rel="icon" href="https://www.genewellness.com.tw/images/og-logo.png" type="image/png">
     <link rel="apple-touch-icon" href="https://www.genewellness.com.tw/images/og-logo.png">
+
+    <meta property="og:title" content="成長科學專欄 - 劍橋博士基因檢驗專業團隊">
+    <meta property="og:description" content="成長從來不是靠單一營養就能達成，而是需要綜合、完整的科學配方與作息協同。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.genewellness.com.tw/blog.html">
+    <meta property="og:image" content="https://www.genewellness.com.tw/images/og-logo.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
 
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -30,7 +27,6 @@
         html { scroll-behavior: smooth; }
         body { font-family: 'Noto Sans TC', sans-serif; -webkit-font-smoothing: antialiased; color: #1a1a1a; background-color: #ffffff; }
         
-        /* 全站導覽列通用樣式（與 founder.html 完全一致） */
         .nav-link { padding: 8px 12px; font-size: 15px; color: #727272; transition: all 0.2s; white-space: nowrap; cursor: pointer; text-decoration: none; }
         .nav-link:hover { color: #000; }
         .nav-link.active { background-color: #EBEBEB; color: #1a1a1a; font-weight: 500; border-radius: 4px; }
@@ -46,236 +42,223 @@
 
         .logo-banner { height: 32px; width: auto; }
         @media (min-width: 768px) { .logo-banner { height: 35px; } }
+
+        .filter-btn.active {
+            background-color: #6B8278;
+            color: #ffffff;
+            border-color: #6B8278;
+        }
     </style>
 </head>
-<body id="top" class="flex flex-col min-h-screen">
-    <!-- 頂部閱讀進度條 -->
-    <div class="fixed top-0 left-0 w-full h-[3px] bg-gray-100 z-50">
-        <div id="reading-progress" class="h-full bg-[#6B8278] transition-all duration-150" style="width: 0%;"></div>
-    </div>
-
-    <!-- 導覽列（與 founder.html 完全一致的極簡白底結構，確保子資料夾路徑正確） -->
-    <header class="sticky top-0 z-40 bg-white border-b border-gray-100">
-        <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
-            <a href="../index.html" class="flex items-center">
-                <img src="../健曜國際 Logo.jpg" alt="健曜國際 GeneWellness" class="logo-banner object-contain">
-            </a>
-            <nav class="hidden md:flex items-center space-x-2">
-                <a href="../index.html" class="nav-link">首頁</a>
-                <a href="../growthdetail.html" class="nav-link">成長檢測</a>
-                <a href="../blog.html" class="nav-link active">成長專欄</a>
-                <a href="../founder.html" class="nav-link">關於創始人</a>
-                <a href="../company.html" class="nav-link">關於我們</a>
-            </nav>
-            <a href="../blog.html" class="md:hidden text-xs text-[#727272] hover:text-black tracking-wider">
-                ← 返回專欄
-            </a>
-        </div>
-    </header>
+<body class="flex flex-col min-h-screen">
+    <!-- 自動載入全站共用導覽列 -->
+    <div id="nav-placeholder"></div>
 
     <main class="flex-grow">
-        <!-- 文章版頭區 -->
-        <section class="max-w-3xl mx-auto px-6 pt-12 pb-8 md:pt-16">
-            <div class="flex items-center space-x-2 text-xs text-gray-400 tracking-widest uppercase mb-4">
-                <a href="../blog.html" class="hover:text-black transition">成長科學專欄</a>
-                <span>/</span>
-                <span class="text-[#6B8278] font-medium">觀念破除 × 協同營養</span>
-            </div>
-
-            <h1 class="text-2xl md:text-3xl font-bold text-[#1a1a1a] leading-[1.5] tracking-wider mb-6">
-                只補鈣就夠了嗎？成長是一場「團隊合作」，解析骨骼發育的關鍵協同營養素
+        <!-- 專欄主視覺標題區 -->
+        <section class="max-w-4xl mx-auto px-6 pt-12 pb-10 md:pt-20 md:pb-14 text-center">
+            <p class="text-gray-400 text-xs tracking-[0.2em] uppercase mb-3">
+                SCIENCE KNOWLEDGE BASE / 成長科學知識庫
+            </p>
+            <h1 class="text-2xl md:text-3xl font-bold tracking-wider text-[#1a1a1a] mb-5">
+                成長科學專欄
             </h1>
-
-            <div class="flex items-center space-x-4 text-xs text-gray-400 font-light tracking-wider pb-8 border-b border-gray-100">
-                <span>發布日期：2026.11.30</span>
-                <span>•</span>
-                <span>閱讀時間約 4 分鐘</span>
-            </div>
-
-            <!-- 引言 -->
-            <p class="mt-8 text-base md:text-[17px] text-[#333333] font-light leading-[2.1]">
-                「每天早晚一杯鮮奶，還另外買了高單位鈣片，為什麼孩子的成長曲線還是跟不上同齡同學？」這是許多重視孩子發育的家長心中最大的疑問。事實上，營養學界早已證實：<strong class="font-bold text-[#1a1a1a]">成長從來不是靠單一營養就能達成，而是需要綜合、完整的科學配方。</strong>
+            <p class="text-[#333333] text-sm md:text-base font-light leading-[2] max-w-2xl mx-auto">
+                成長從來不是靠單一營養就能達成，而是需要綜合、完整的科學配方與作息協同。<br class="hidden sm:inline" />
+                我們以實證營養與生理節律為核心，陪您看懂孩子的骨骼發育、深層睡眠與全食物吸收關鍵。
             </p>
 
-            <!-- 科學重點摘要框 -->
-            <div class="mt-8 p-6 md:p-8 bg-[#F5F5F5] border-l-2 border-[#6B8278]">
-                <p class="text-xs font-bold tracking-[0.2em] text-[#6B8278] uppercase mb-4">KEY TAKEAWAYS / 本篇科學重點</p>
-                <ul class="space-y-3 text-sm text-[#333333] font-light leading-[1.9]">
-                    <li><strong class="font-medium text-[#1a1a1a]">01. 單補鈣質的盲點：</strong>缺少維生素 D、K2 與鎂的協同，吃進去的鈣質難以順利吸收並精準沉積於骨骼。</li>
-                    <li><strong class="font-medium text-[#1a1a1a]">02. 日夜接力機制：</strong>白天的能量代謝、體能表現與夜晚的深層熟睡，共同決定了營養能否有效轉化為成長動力。</li>
-                    <li><strong class="font-medium text-[#1a1a1a]">03. 全食物型態優勢：</strong>透過專利 <strong class="font-medium text-[#1a1a1a]">NDS® 全生物酵母載體</strong>包覆的營養素，具備高生物利用率且溫和不刺激腸胃。</li>
-                </ul>
-            </div>
+            <!-- 動態分類篩選標籤列（自動讀取 articles.json 生成） -->
+            <div class="mt-8 flex flex-wrap items-center justify-center gap-2.5" id="category-filters"></div>
         </section>
 
-        <!-- 文章正文區 -->
-        <article class="max-w-3xl mx-auto px-6 pb-16 space-y-12 text-base text-[#333333] font-light leading-[2.1]">
-            
-            <!-- 第一節 -->
-            <section class="space-y-5">
-                <h2 class="text-xl font-bold text-[#1a1a1a] tracking-wider">
-                    一、 為什麼天天補鈣，成長進度依然卡關？
-                </h2>
-                <p>
-                    如果把孩子的骨骼發育比喻成「蓋一棟大樓」，<strong class="font-medium text-[#1a1a1a]">鈣質確實是最基礎的磚塊</strong>。但試想一下，如果工地上只有堆滿地的磚塊，卻沒有水泥、沒有鋼筋架構，也沒有負責搬運與砌牆的工人，大樓有辦法順利往上蓋嗎？
-                </p>
-                <p>
-                    市售許多傳統單方鈣片（如碳酸鈣）不僅需要依賴胃酸分解、吸收率有限，還容易讓腸胃敏感的孩子出現脹氣或排便不順的負擔。更重要的是，<strong class="font-medium text-[#1a1a1a]">當體內缺乏其他「協同營養素」時，單一高劑量的鈣質往往只是穿腸而過，無法真正發揮支持發育的價值。</strong>
-                </p>
-            </section>
+        <!-- 文章列表區 -->
+        <section class="bg-[#F5F5F5] py-14 md:py-20 border-t border-gray-100">
+            <div class="max-w-4xl mx-auto px-6">
+                
+                <!-- 載入中提示 -->
+                <div id="loading-state" class="text-center py-12 text-sm text-[#727272] font-light tracking-wider">
+                    正在載入最新成長科學文章...
+                </div>
 
-            <!-- 第二節：4大協同拼圖 -->
-            <section class="space-y-5">
-                <h2 class="text-xl font-bold text-[#1a1a1a] tracking-wider">
-                    二、 缺一不可！建構健康骨骼的 4 大關鍵拼圖
-                </h2>
-                <p>
-                    要讓補充進去的營養發揮最大綜效，配方中必須具備完整的團隊合作機制：
-                </p>
+                <!-- 置頂精選文章容器 -->
+                <div id="featured-article-container" class="mb-10"></div>
 
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
-                    <div class="p-6 bg-[#FAFAFA] border border-gray-200 rounded-sm">
-                        <p class="text-xs font-medium text-[#6B8278] tracking-wider mb-1.5">拼圖 01｜高吸收鈣 ＋ 鎂</p>
-                        <h3 class="text-base font-bold text-[#1a1a1a] tracking-wide mb-2.5">黃金比例的結構雙核心</h3>
+                <!-- 一般文章卡片網格容器 -->
+                <div id="articles-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8"></div>
+
+                <!-- 底部官方 LINE 諮詢導流區塊 -->
+                <div class="mt-16 bg-white p-8 md:p-10 border border-gray-200 rounded-sm shadow-sm flex flex-col md:flex-row items-center justify-between gap-6">
+                    <div class="text-center md:text-left max-w-lg">
+                        <p class="text-xs text-[#6B8278] font-medium tracking-[0.15em] uppercase mb-2">
+                            PERSONALIZED CONSULTATION
+                        </p>
+                        <h2 class="text-xl font-bold tracking-wider text-[#1a1a1a] mb-3">
+                            每個孩子的成長節奏都獨一無二
+                        </h2>
                         <p class="text-sm text-[#333333] font-light leading-[1.9]">
-                            鈣與鎂是維持骨骼與牙齒正常發育的基礎拍檔。適量的鎂不僅參與能量代謝，更能幫助維持神經與肌肉的正常功能，讓孩子在白天活動與夜間休息時保持平衡。
+                            不確定孩子目前處於哪個發育階段，或該如何搭配飲食與全食物營養？加入官方 LINE 好友（ID: @394kplur），留下孩子的年齡與目前最在意的狀況，由專業團隊為您一對一評估。
                         </p>
                     </div>
-
-                    <div class="p-6 bg-[#FAFAFA] border border-gray-200 rounded-sm">
-                        <p class="text-xs font-medium text-[#6B8278] tracking-wider mb-1.5">拼圖 02｜維生素 D ＋ 維生素 K2</p>
-                        <h3 class="text-base font-bold text-[#1a1a1a] tracking-wide mb-2.5">吸收與精準導航的關鍵</h3>
-                        <p class="text-sm text-[#333333] font-light leading-[1.9]">
-                            維生素 D 負責在消化道開啟大門「增進鈣吸收」；而維生素 K2 則扮演導航員角色，協助活化骨鈣素，促進骨質的鈣化，讓鈣質精準留在該去的地方。
-                        </p>
-                    </div>
-
-                    <div class="p-6 bg-[#FAFAFA] border border-gray-200 rounded-sm">
-                        <p class="text-xs font-medium text-[#6D8299] tracking-wider mb-1.5">拼圖 03｜天然生理胺基酸（離胺酸、色胺酸）</p>
-                        <h3 class="text-base font-bold text-[#1a1a1a] tracking-wide mb-2.5">架構支撐與夜間深睡路徑</h3>
-                        <p class="text-sm text-[#333333] font-light leading-[1.9]">
-                            離胺酸是蛋白質合成的重要必需胺基酸；而色胺酸則是支持天然睡眠平衡路徑（色胺酸 → 血清素 → 褪黑激素）的關鍵原料，幫助孩子放鬆入睡，把握夜間黃金修復期。
-                        </p>
-                    </div>
-
-                    <div class="p-6 bg-[#FAFAFA] border border-gray-200 rounded-sm">
-                        <p class="text-xs font-medium text-[#6D8299] tracking-wider mb-1.5">拼圖 04｜完整 B 群 ＋ 酵母 β-葡聚醣</p>
-                        <h3 class="text-base font-bold text-[#1a1a1a] tracking-wide mb-2.5">日間代謝續航與穩定好體質</h3>
-                        <p class="text-sm text-[#333333] font-light leading-[1.9]">
-                            完整維生素 B 群與膽鹼協助維持日間學習專注與運動能量代謝；搭配酵母 β-葡聚醣與穀胱甘肽前驅物調整體質，讓孩子在季節交替時依然保有穩固保護力，成長不中斷。
-                        </p>
+                    <div class="shrink-0 flex flex-col sm:flex-row gap-3 w-full md:w-auto">
+                        <a href="https://lin.ee/P1Ck99q" target="_blank" rel="noopener noreferrer"
+                           class="px-6 py-3 bg-[#6B8278] hover:bg-[#556960] text-white text-sm font-medium tracking-wider rounded-sm transition text-center">
+                            開啟 LINE 專人諮詢
+                        </a>
+                        <a href="growthdetail.html"
+                           class="px-6 py-3 bg-white hover:bg-gray-50 text-[#1a1a1a] border border-gray-300 text-sm font-normal tracking-wider rounded-sm transition text-center">
+                            了解成長檢測服務
+                        </a>
                     </div>
                 </div>
-            </section>
 
-            <!-- 第三節：NDS 酵母載體解析 -->
-            <section class="space-y-5">
-                <h2 class="text-xl font-bold text-[#1a1a1a] tracking-wider">
-                    三、 吃進去不等於吸收！專利 NDS® 全生物酵母載體的科學突破
-                </h2>
-                <p>
-                    除了配方要全面，<strong class="font-medium text-[#1a1a1a]">「營養素的型態」</strong>更是決定生物利用率的勝負關鍵。一般化學合成的維生素與礦物質，分子結構與天然食物截然不同，人體辨識度低，容易在消化過程中流失或造成腸胃不適。
-                </p>
-                <p>
-                    為了解決這個難題，我們採用全球專利 <strong class="font-medium text-[#1a1a1a]">NDS® 全生物酵母載體技術</strong>，透過生物同化發酵製程，將維生素與礦物質完整包埋於天然酵母的蛋白質胜肽基質中，轉化為人體最熟悉的<strong class="font-medium text-[#1a1a1a]">「全食物型態（Food-Form）」</strong>：
-                </p>
-
-                <!-- 比較表格 -->
-                <div class="overflow-x-auto pt-2">
-                    <table class="w-full text-sm text-left border-collapse border border-gray-200">
-                        <thead>
-                            <tr class="bg-[#F5F5F5] text-[#1a1a1a] border-b border-gray-200">
-                                <th class="py-3.5 px-4 font-bold tracking-wider w-1/4">比較項目</th>
-                                <th class="py-3.5 px-4 font-bold tracking-wider w-2/5 text-[#6B8278]">NDS® 全生物酵母複合物</th>
-                                <th class="py-3.5 px-4 font-bold tracking-wider w-1/3 text-[#727272]">一般化學合成單方補充品</th>
-                            </tr>
-                        </thead>
-                        <tbody class="divide-y divide-gray-200 bg-white font-light">
-                            <tr>
-                                <td class="py-3.5 px-4 font-medium text-[#1a1a1a] bg-[#FAFAFA]">營養素型態</td>
-                                <td class="py-3.5 px-4 text-[#1a1a1a]">全食物型態（天然酵母蛋白胜肽包覆）</td>
-                                <td class="py-3.5 px-4 text-[#727272]">純化無機鹽類或化學合成結構</td>
-                            </tr>
-                            <tr>
-                                <td class="py-3.5 px-4 font-medium text-[#1a1a1a] bg-[#FAFAFA]">吸收利用率</td>
-                                <td class="py-3.5 px-4 text-[#6B8278] font-medium">生物利用率大幅提升，體內留存佳</td>
-                                <td class="py-3.5 px-4 text-[#727272]">吸收率受限，多餘部分易隨尿液排出</td>
-                            </tr>
-                            <tr>
-                                <td class="py-3.5 px-4 font-medium text-[#1a1a1a] bg-[#FAFAFA]">腸胃溫和度</td>
-                                <td class="py-3.5 px-4 text-[#1a1a1a]">貼近天然食物基質，溫和不刺激腸胃</td>
-                                <td class="py-3.5 px-4 text-[#727272]">空腹食用易有胃部不適、脹氣或便祕感</td>
-                            </tr>
-                            <tr>
-                                <td class="py-3.5 px-4 font-medium text-[#1a1a1a] bg-[#FAFAFA]">配方協同性</td>
-                                <td class="py-3.5 px-4 text-[#1a1a1a]">自帶完整 B 群、胺基酸與多醣體輔助因子</td>
-                                <td class="py-3.5 px-4 text-[#727272]">成分單一，需額外購買多瓶拼湊</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </section>
-
-            <!-- 第四節：結語 -->
-            <section class="space-y-5">
-                <h2 class="text-xl font-bold text-[#1a1a1a] tracking-wider">
-                    四、 給成長期孩子真正完整的營養拼圖
-                </h2>
-                <p>
-                    孩子的成長黃金期只有一次，與其每天讓孩子吞下瓶瓶罐罐的單一補充品，不如回歸人體最自然的生理需求——用<strong class="font-medium text-[#1a1a1a]">「全食物高吸收基底 × 骨骼關鍵營養 × 夜間深睡放鬆 × 日間專注保護力」</strong>的完整配方，陪孩子穩健走過每一個發育階段。
-                </p>
-            </section>
-        </article>
-
-        <!-- 文末行動呼籲區塊（採用全站一致的 #F5F5F5 區塊風格） -->
-        <section class="bg-[#F5F5F5] py-16 border-t border-gray-100">
-            <div class="max-w-3xl mx-auto px-6 text-center">
-                <p class="text-xs font-medium text-[#6B8278] tracking-[0.2em] uppercase mb-3">
-                    GENEWELLNESS GROWTH SUPPORT
-                </p>
-                <h3 class="text-xl md:text-2xl font-bold text-[#1a1a1a] tracking-wider leading-relaxed mb-4">
-                    成長從來不是單一營養就能達成，<br class="hidden sm:inline" />讓專業團隊為您的孩子規劃完整營養支持
-                </h3>
-                <p class="text-sm text-[#333333] font-light leading-[2] max-w-xl mx-auto mb-8">
-                    加入官方 LINE 好友（ID: @394kplur），直接回覆「孩子的年齡＋目前最在意的狀況」，即可獲得一對一成長營養評估與 NDS® 全生物酵母成長系列完整介紹。
-                </p>
-                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-                    <a href="https://lin.ee/P1Ck99q" target="_blank" rel="noopener noreferrer"
-                       class="w-full sm:w-auto px-8 py-3.5 bg-[#6B8278] hover:bg-[#556960] text-white text-sm font-medium tracking-wider rounded-sm transition">
-                        立即加入 LINE 一對一成長諮詢
-                    </a>
-                    <a href="../growthdetail.html"
-                       class="w-full sm:w-auto px-8 py-3.5 bg-white hover:bg-gray-50 text-[#1a1a1a] border border-gray-300 text-sm font-normal tracking-wider rounded-sm transition">
-                        了解成長基因與科學檢測
-                    </a>
-                </div>
             </div>
         </section>
-
-        <!-- 返回列表導覽 -->
-        <div class="max-w-3xl mx-auto px-6 py-8 flex items-center justify-between text-xs text-[#727272] tracking-wider">
-            <a href="../blog.html" class="hover:text-black transition">← 返回所有成長科學文章</a>
-            <a href="#top" class="hover:text-black transition">回到頂部 ↑</a>
-        </div>
     </main>
 
-    <!-- 頁尾 Footer（與全站一致） -->
-    <footer class="bg-white border-t border-gray-100 py-10 text-center text-xs text-gray-400 font-light tracking-wider">
-        <div class="max-w-4xl mx-auto px-6 space-y-2">
-            <p class="font-medium text-[#1a1a1a] text-sm">健曜國際有限公司 GeneWellness International Co., Ltd.</p>
-            <p>新北市林口區（經濟部林口新創園 A6 棟）｜客服信箱：sales.genewellness@gmail.com</p>
-            <p class="text-[11px] pt-2">※ 本專欄內容僅供日常營養與健康知識參考，一般食品與營養補充品不具醫療效能，如有特殊生理狀況請諮詢專業醫師或營養師。</p>
-            <p class="pt-2">&copy; 2026 GeneWellness. All Rights Reserved.</p>
-        </div>
-    </footer>
+    <!-- 自動載入全站共用頁尾 -->
+    <div id="footer-placeholder"></div>
 
+    <!-- 全站共用選單與頁尾腳本 -->
+    <script src="main.js"></script>
+
+    <!-- 自動讀取 articles.json 並渲染文章卡片 -->
     <script>
-        window.addEventListener('scroll', () => {
-            const scrollTop = window.scrollY;
-            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-            const scrollPercent = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
-            document.getElementById('reading-progress').style.width = scrollPercent + '%';
-        });
+        const CATEGORY_MAP = [
+            { key: 'all', label: '全部文章' },
+            { key: 'synergy', label: '協同營養與骨骼' },
+            { key: 'sleep', label: '深層睡眠科學' },
+            { key: 'nds', label: '全食物酵母原料' },
+            { key: 'vitality', label: '專注體力與保護力' }
+        ];
+
+        let allArticles = [];
+        let currentFilter = 'all';
+
+        async function initBlog() {
+            try {
+                const response = await fetch(`articles.json?v=${new Date().getTime()}`);
+                if (!response.ok) throw new Error('無法讀取 articles.json');
+                allArticles = await response.json();
+
+                document.getElementById('loading-state').style.display = 'none';
+                renderFilterButtons();
+                renderArticles();
+            } catch (error) {
+                document.getElementById('loading-state').innerHTML = 
+                    '目前尚未建立 articles.json 清單檔，請確認根目錄已設定自動化更新。';
+                console.error(error);
+            }
+        }
+
+        function renderFilterButtons() {
+            const filterContainer = document.getElementById('category-filters');
+            filterContainer.innerHTML = CATEGORY_MAP.map(cat => {
+                const count = cat.key === 'all' 
+                    ? allArticles.length 
+                    : allArticles.filter(a => a.category === cat.key).length;
+                const activeClass = currentFilter === cat.key ? 'active' : '';
+                return `
+                    <button onclick="setFilter('${cat.key}')" 
+                            class="filter-btn ${activeClass} px-4 py-1.5 text-xs md:text-sm font-normal tracking-wider border border-gray-300 bg-white text-[#727272] hover:border-[#6B8278] hover:text-[#1a1a1a] rounded-sm transition cursor-pointer">
+                        ${cat.label} (${count})
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function setFilter(categoryKey) {
+            currentFilter = categoryKey;
+            renderFilterButtons();
+            renderArticles();
+        }
+
+        function renderArticles() {
+            const featuredContainer = document.getElementById('featured-article-container');
+            const gridContainer = document.getElementById('articles-grid');
+
+            const filtered = currentFilter === 'all' 
+                ? allArticles 
+                : allArticles.filter(a => a.category === currentFilter);
+
+            const featuredArticle = filtered.find(a => a.featured);
+            const normalArticles = filtered.filter(a => a !== featuredArticle);
+
+            if (featuredArticle) {
+                const highlightGrid = (featuredArticle.highlightItems || []).map((item, idx) => {
+                    const bgClass = idx < 2 ? 'bg-[#EBF0ED]/70' : 'bg-[#EEF2F6]/80';
+                    return `<div class="${bgClass} px-3 py-2 rounded-sm text-xs text-[#1a1a1a] font-normal tracking-wide">${item}</div>`;
+                }).join('');
+
+                featuredContainer.innerHTML = `
+                    <a href="${featuredArticle.url}" class="group block bg-white border border-gray-200 rounded-sm shadow-sm hover:shadow-md transition overflow-hidden">
+                        <div class="grid grid-cols-1 md:grid-cols-12">
+                            <div class="md:col-span-5 bg-[#FAFAFA] border-b md:border-b-0 md:border-r border-gray-100 p-7 flex flex-col justify-between">
+                                <div class="flex items-center justify-between">
+                                    <span class="px-2.5 py-1 text-[11px] font-medium bg-[#6B8278] text-white tracking-widest uppercase">
+                                        FEATURED / 必讀置頂
+                                    </span>
+                                    <span class="text-xs text-[#727272] tracking-wider">${featuredArticle.categoryName}</span>
+                                </div>
+                                <div class="my-6 bg-white p-4 border border-gray-200 rounded-sm">
+                                    <div class="text-[11px] font-medium text-[#6B8278] tracking-widest uppercase mb-2.5">${featuredArticle.highlightBoxTitle || '核心重點速覽'}</div>
+                                    <div class="grid grid-cols-2 gap-2">${highlightGrid}</div>
+                                </div>
+                                <div class="text-xs text-gray-400 font-light tracking-wider">${featuredArticle.readTime}</div>
+                            </div>
+                            <div class="md:col-span-7 p-7 md:p-9 flex flex-col justify-between">
+                                <div>
+                                    <div class="flex items-center space-x-2 text-xs text-gray-400 tracking-wider mb-3">
+                                        <span class="text-[#6B8278] font-medium">${featuredArticle.subTag || featuredArticle.categoryName}</span>
+                                        <span>•</span>
+                                        <span>${featuredArticle.date}</span>
+                                    </div>
+                                    <h2 class="text-xl md:text-2xl font-bold text-[#1a1a1a] group-hover:text-[#6B8278] transition leading-relaxed tracking-wide mb-4">
+                                        ${featuredArticle.title}
+                                    </h2>
+                                    <p class="text-sm text-[#333333] font-light leading-[2] mb-6">${featuredArticle.summary}</p>
+                                </div>
+                                <div class="flex items-center justify-between pt-4 border-t border-gray-100">
+                                    <span class="text-xs text-gray-400 font-light tracking-wider">${featuredArticle.hashtags || ''}</span>
+                                    <span class="text-xs font-medium text-[#1a1a1a] group-hover:text-[#6B8278] tracking-widest uppercase transition">
+                                        閱讀完整文章 →
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                `;
+            } else {
+                featuredContainer.innerHTML = '';
+            }
+
+            gridContainer.innerHTML = normalArticles.map((article, idx) => {
+                const articleNum = String(idx + (featuredArticle ? 2 : 1)).padStart(2, '0');
+                return `
+                    <article class="bg-white border border-gray-200 rounded-sm shadow-sm hover:shadow-md transition flex flex-col justify-between p-7">
+                        <div>
+                            <div class="flex items-center justify-between pb-4 mb-4 border-b border-gray-100">
+                                <span class="text-xs font-medium text-[#6B8278] tracking-wider">${article.categoryName}</span>
+                                <span class="text-[11px] text-gray-400 tracking-[0.2em] uppercase">NO. ${articleNum}</span>
+                            </div>
+                            <div class="text-xs text-gray-400 font-light tracking-wider mb-2">${article.date} • ${article.readTime}</div>
+                            <h3 class="text-lg font-bold text-[#1a1a1a] leading-relaxed tracking-wide mb-3 hover:text-[#6B8278] transition">
+                                <a href="${article.url}">${article.title}</a>
+                            </h3>
+                            <p class="text-sm text-[#333333] font-light leading-[1.9] mb-6">${article.summary}</p>
+                        </div>
+                        <div class="pt-4 border-t border-gray-100 flex items-center justify-between">
+                            <span class="text-[11px] text-gray-400 font-light">${article.hashtags || ''}</span>
+                            <a href="${article.url}" class="text-xs font-medium text-[#1a1a1a] hover:text-[#6B8278] tracking-wider transition">
+                                閱讀全文 →
+                            </a>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+        }
+
+        initBlog();
     </script>
 </body>
 </html>
