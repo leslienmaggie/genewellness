@@ -160,6 +160,26 @@
     ]
   },
   {
+    "id": "sleep_deprivation_early_puberty",
+    "featured": true,
+    "category": "endocrine",
+    "categoryName": "內分泌",
+    "subTag": "青春期節律 × 骨齡守護",
+    "date": "2026.11.30",
+    "readTime": "閱讀時間約 5 分鐘",
+    "title": "孩子熬夜不只是長得慢，更可能誘發「性早熟」？解析褪黑激素、骨齡超前與最終身高的隱形危機",
+    "summary": "長期熬夜與夜間過度接觸螢幕藍光，會直接抑制松果體分泌褪黑激素，進而解除對下視丘—性腺軸（HPG axis）的天然抑制煞車，增加兒童性早熟與骨齡超前閉合的風險。帶您一次看懂熬夜如何從內分泌與代謝雙重壓縮孩子的最終身高。",
+    "hashtags": "#熬夜與性早熟 #褪黑激素 #骨齡超前",
+    "url": "articles/sleep_deprivation_early_puberty.html",
+    "highlightBoxTitle": "守護發育節律 4 重點",
+    "highlightItems": [
+      "褪黑激素是性腺軸的天然煞車器",
+      "熬夜與夜燈藍光削弱抑制力",
+      "警惕生長激素減少與骨齡超前雙重壓縮",
+      "睡前無螢幕與全黑睡眠環境"
+    ]
+  },
+  {
     "id": "sugar_block_GH",
     "featured": true,
     "category": "nutrition, endocrine",
