@@ -30,10 +30,21 @@ function loadComponents() {
 function initNavLogic() {
     const hb = document.getElementById('hamburger-btn');
     const menu = document.getElementById('mobile-nav-panel');
+    const newsTrigger = document.getElementById('mobile-news-trigger');
+    const newsBox = document.getElementById('mobile-news-box');
     const trigger = document.getElementById('mobile-sub-trigger');
     const subBox = document.getElementById('mobile-sub-box');
 
-    // 定義手機版下拉選單的內容 (確保這裡跟你的 nav 結構匹配)
+    // 定義手機版「新知」下拉選單內容
+    const newsHtml = `
+        <a href="blog.html" class="sub-item">成長科學專欄</a>
+        <a href="https://drlesliechen.wordpress.com/" target="_blank" class="sub-item flex items-center justify-between pr-4">
+            <span>劍橋博士的基因醫學</span>
+            <span class="text-xs text-gray-400">↗</span>
+        </a>
+    `;
+
+    // 定義手機版「檢測」下拉選單的內容 (確保這裡跟你的 nav 結構匹配)
     const subHtml = `
         <a href="wgs.html" class="sub-item">WGS 全基因體檢測</a>
         <a href="wes.html" class="sub-item">WES 外顯體基因檢測</a>
@@ -46,6 +57,19 @@ function initNavLogic() {
         hb.onclick = (e) => {
             e.stopPropagation();
             menu.classList.toggle('show');
+        };
+    }
+
+    // 手機版「新知」子選單點擊
+    if (newsTrigger && newsBox) {
+        newsTrigger.onclick = (e) => {
+            e.stopPropagation();
+            if (!newsBox.innerHTML.trim()) {
+                newsBox.innerHTML = newsHtml;
+            }
+            newsBox.classList.toggle('hidden');
+            newsBox.classList.toggle('flex');
+            newsBox.classList.toggle('active');
         };
     }
 
