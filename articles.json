@@ -1,5 +1,25 @@
 [
   {
+    "id": "exercise-timing-hormone-and-sleep",
+    "featured": false,
+    "category": "exercise",
+    "categoryName": "運動",
+    "subTag": "時間生理學 × 內分泌與睡眠",
+    "date": "2026.12.21",
+    "readTime": "閱讀時間約 5 分鐘",
+    "title": "把握運動後的生理脈衝窗口：解析「運動強度、時間點」對生長軸與夜間深睡的雙向影響",
+    "summary": "運動不只是消耗熱量，更會直接調節體內的生長激素脈衝與晝夜體溫節律。深入解析運動強度閾值、白天與傍晚運動的生理差異，以及如何避免睡前劇烈運動干擾深層慢波睡眠。",
+    "hashtags": "#運動時間點 #生理脈衝窗口 #深層睡眠節律",
+    "url": "articles/exercise-timing-hormone-and-sleep.html",
+    "highlightBoxTitle": "運動時間與強度調控 4 大重點",
+    "highlightItems": [
+      "運動誘發生長脈衝閾值",
+      "日間陽光運動穩固節律",
+      "睡前2小時避免劇烈運動",
+      "運動降溫銜接夜間深睡"
+    ]
+  },
+  {
     "id": "vertical-impact-growth-plate",
     "featured": false,
     "category": "exercise",
