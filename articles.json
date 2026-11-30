@@ -20,6 +20,26 @@
     ]
   },
   {
+    "id": "age-specific-exercise-and-overtraining",
+    "featured": false,
+    "category": "exercise",
+    "categoryName": "運動",
+    "subTag": "骨骼生物力學 × 運動處方",
+    "date": "2026.12.14",
+    "readTime": "閱讀時間約 5 分鐘",
+    "title": "跳繩、打籃球真的能刺激長高嗎？解析「縱向機械應力」對成長板的活化機制與兒童科學運動處方",
+    "summary": "從骨骼生物力學出發，解析適度間歇性縱向衝擊力（如跳繩、籃球）如何透過機械力傳導活化成長板軟骨細胞增殖，並整理不同階段兒童的科學運動處方與營養協同原則。",
+    "hashtags": "#成長板刺激 #縱向跳躍運動 #骨骼生物力學",
+    "url": "articles/age-specific-exercise-and-overtraining.html",
+    "highlightBoxTitle": "活化成長板 4 大運動科學關鍵",
+    "highlightItems": [
+      "間歇性縱向機械應力",
+      "軟骨細胞增殖訊號",
+      "中高強度脈衝刺激",
+      "運動後營養黃金修復"
+    ]
+  },
+  {
     "id": "growth-endocrine-nutrition-blood-test",
     "featured": false,
     "category": "endocrine",
