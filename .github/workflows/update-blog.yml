@@ -1,0 +1,38 @@
+name: Auto Update Blog Index
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'articles/*.html'
+      - 'scripts/build_articles.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-json:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install BeautifulSoup4
+        run: pip install beautifulsoup4
+
+      - name: Generate articles.json
+        run: python scripts/build_articles.py
+
+      - name: Commit and push updated articles.json
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add articles.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: 自動更新文章總覽清單 articles.json" && git push)
