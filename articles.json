@@ -20,6 +20,26 @@
     ]
   },
   {
+    "id": "age-specific-exercise-and-overtraining",
+    "featured": false,
+    "category": "exercise",
+    "categoryName": "運動",
+    "subTag": "時間生理學 × 內分泌與睡眠",
+    "date": "2026.12.21",
+    "readTime": "閱讀時間約 5 分鐘",
+    "title": "把握運動後的生理脈衝窗口：解析「運動強度、時間點」對生長軸與夜間深睡的雙向影響",
+    "summary": "運動不只是消耗熱量，更會直接調節體內的生長激素脈衝與晝夜體溫節律。深入解析運動強度閾值、白天與傍晚運動的生理差異，以及如何避免睡前劇烈運動干擾深層慢波睡眠。",
+    "hashtags": "#運動時間點 #生理脈衝窗口 #深層睡眠節律",
+    "url": "articles/age-specific-exercise-and-overtraining.html",
+    "highlightBoxTitle": "運動時間與強度調控 4 大重點",
+    "highlightItems": [
+      "運動誘發生長脈衝閾值",
+      "日間陽光運動穩固節律",
+      "睡前2小時避免劇烈運動",
+      "運動降溫銜接夜間深睡"
+    ]
+  },
+  {
     "id": "vertical-impact-growth-plate",
     "featured": false,
     "category": "exercise",
@@ -31,26 +51,6 @@
     "summary": "從骨骼生物力學出發，解析適度間歇性縱向衝擊力（如跳繩、籃球）如何透過機械力傳導活化成長板軟骨細胞增殖，並整理不同階段兒童的科學運動處方與營養協同原則。",
     "hashtags": "#成長板刺激 #縱向跳躍運動 #骨骼生物力學",
     "url": "articles/vertical-impact-growth-plate.html",
-    "highlightBoxTitle": "活化成長板 4 大運動科學關鍵",
-    "highlightItems": [
-      "間歇性縱向機械應力",
-      "軟骨細胞增殖訊號",
-      "中高強度脈衝刺激",
-      "運動後營養黃金修復"
-    ]
-  },
-  {
-    "id": "age-specific-exercise-and-overtraining",
-    "featured": false,
-    "category": "exercise",
-    "categoryName": "運動",
-    "subTag": "骨骼生物力學 × 運動處方",
-    "date": "2026.12.14",
-    "readTime": "閱讀時間約 5 分鐘",
-    "title": "跳繩、打籃球真的能刺激長高嗎？解析「縱向機械應力」對成長板的活化機制與兒童科學運動處方",
-    "summary": "從骨骼生物力學出發，解析適度間歇性縱向衝擊力（如跳繩、籃球）如何透過機械力傳導活化成長板軟骨細胞增殖，並整理不同階段兒童的科學運動處方與營養協同原則。",
-    "hashtags": "#成長板刺激 #縱向跳躍運動 #骨骼生物力學",
-    "url": "articles/age-specific-exercise-and-overtraining.html",
     "highlightBoxTitle": "活化成長板 4 大運動科學關鍵",
     "highlightItems": [
       "間歇性縱向機械應力",
