@@ -120,6 +120,26 @@
     ]
   },
   {
+    "id": "vitamin_d",
+    "featured": true,
+    "category": "nutrition",
+    "categoryName": "營養",
+    "subTag": "陽光營養 × 挑選指南",
+    "date": "2026.11.30",
+    "readTime": "閱讀時間約 5 分鐘",
+    "title": "台灣陽光這麼強，為什麼孩子還是缺維生素 D？解析日照迷思、D2 與 D3 型態及挑選指南",
+    "summary": "別以為住在台灣就不會缺維生素 D！膚色越深、越曬黑的人，黑色素保護層越強，反而需要更長的日照時間才能合成；加上夏天吹冷氣導致日照不足。本篇完整解析維生素 D 功能、D2 與 D3 型態差異、常見來源與 4 大挑選原則。",
+    "hashtags": "#維生素D3 #日照合成迷思 #營養挑選指南",
+    "url": "articles/vitamin_d.html",
+    "highlightBoxTitle": "維生素 D 關鍵重點",
+    "highlightItems": [
+      "曬黑者更需適度日照",
+      "避開冷氣房日照赤字",
+      "優先選活性更高的 D3",
+      "油脂基底與複方協同"
+    ]
+  },
+  {
     "id": "calcium-is-not-enough",
     "featured": true,
     "category": "nutrition",
