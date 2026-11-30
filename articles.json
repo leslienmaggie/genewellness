@@ -280,6 +280,26 @@
     ]
   },
   {
+    "id": "puberty-hormone-blood-markers",
+    "featured": true,
+    "category": "testing",
+    "categoryName": "科學檢測",
+    "subTag": "數據判讀 × 內分泌指標",
+    "date": "2026.11.30",
+    "readTime": "閱讀時間約 5 分鐘",
+    "title": "看懂成長追蹤血液報告！解析 LH、FSH、雌二醇（E2）與睪固酮如何判斷青春期啟動與骨齡進度",
+    "summary": "孩子最近突然抽高，究竟是正常發育還是青春期提早報到？單靠肉眼觀察往往不夠精準！本文帶家長一次看懂成長追蹤血液檢測中的四大關鍵荷爾蒙指標：黃體生成素（LH）、濾泡刺激素（FSH）、雌二醇（E2）與睪固酮（Testosterone）的生理意義與判讀重點。",
+    "hashtags": "#LH與FSH #雌二醇與睪固酮 #成長血液檢測",
+    "url": "articles/puberty-hormone-blood-markers.html",
+    "highlightBoxTitle": "青春期 4 大核心血液指標",
+    "highlightItems": [
+      "LH 黃體生成素（性腺軸啟動核心）",
+      "FSH 濾泡刺激素（性腺發育訊號）",
+      "E2 雌二醇（影響乳房發育與骨齡閉合）",
+      "Testosterone 睪固酮（男性發育與肌骨成長）"
+    ]
+  },
+  {
     "id": "calcium-is-not-enough",
     "featured": true,
     "category": "nutrition",
