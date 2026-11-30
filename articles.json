@@ -120,6 +120,26 @@
     ]
   },
   {
+    "id": "growth_hormone",
+    "featured": true,
+    "category": "endocrine",
+    "categoryName": "內分泌與作息",
+    "subTag": "荷爾蒙機制 × 生活啟動",
+    "date": "2026.11.30",
+    "readTime": "閱讀時間約 6 分鐘",
+    "title": "人體最強的天然修復引擎！解析「生長激素」分泌機制：小孩長高、大人抗老與飲食運動啟動法",
+    "summary": "生長激素（GH）是人體腦下垂體自行合成的關鍵荷爾蒙，不僅主導兒童與青少年的骨骼縱向發育，更是成年人維持代謝、修復組織與延緩老化的核心密碼。帶您一次看懂生長激素的脈衝式分泌機制、臨床施打適應症與副作用提醒，以及透過飲食控糖與運動天然啟動生長激素的科學方法。",
+    "hashtags": "#生長激素 #IGF1生長軸 #自然促進分泌",
+    "url": "articles/growth_hormone.html",
+    "highlightBoxTitle": "生長激素啟動關鍵",
+    "highlightItems": [
+      "腦下垂體脈衝式分泌機制",
+      "小孩促生長板與大人修復抗老",
+      "睡前減糖與足量胺基酸",
+      "非缺乏者優先調整生活作息"
+    ]
+  },
+  {
     "id": "zinc",
     "featured": true,
     "category": "nutrition",
