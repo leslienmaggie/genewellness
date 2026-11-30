@@ -210,8 +210,6 @@
                                 <div>
                                     <div class="flex items-center space-x-2 text-xs text-gray-400 tracking-wider mb-3">
                                         <span class="text-[#6B8278] font-medium">${featuredArticle.subTag || featuredArticle.categoryName}</span>
-                                        <span>•</span>
-                                        <span>${featuredArticle.date}</span>
                                     </div>
                                     <h2 class="text-xl md:text-2xl font-bold text-[#1a1a1a] group-hover:text-[#6B8278] transition leading-relaxed tracking-wide mb-4">
                                         ${featuredArticle.title}
@@ -241,7 +239,7 @@
                                 <span class="text-xs font-medium text-[#6B8278] tracking-wider">${article.categoryName}</span>
                                 <span class="text-[11px] text-gray-400 tracking-[0.2em] uppercase">NO. ${articleNum}</span>
                             </div>
-                            <div class="text-xs text-gray-400 font-light tracking-wider mb-2">${article.date} • ${article.readTime}</div>
+                            <div class="text-xs text-gray-400 font-light tracking-wider mb-2">${article.readTime}</div>
                             <h3 class="text-lg font-bold text-[#1a1a1a] leading-relaxed tracking-wide mb-3 hover:text-[#6B8278] transition">
                                 <a href="${article.url}">${article.title}</a>
                             </h3>
