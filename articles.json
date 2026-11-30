@@ -1,5 +1,25 @@
 [
   {
+    "id": "whole-food-yeast-vs-synthetic",
+    "featured": false,
+    "category": "nds",
+    "categoryName": "全食物酵母原料",
+    "subTag": "原料科學 × 客觀選購指南",
+    "date": "2026.12.07",
+    "readTime": "閱讀時間約 5 分鐘",
+    "title": "全食物形態酵母原料 vs. 一般化學維生素礦物質：吸收機制解析，以及「足量、均衡與長效緩釋型」的客觀選購指南",
+    "summary": "市售營養品主要有「化學合成」與「全食物酵母形態」兩大主流。兩者各有科學特性與適用族群：選擇化學形態時，關鍵在於「配方比例均衡、足量，且避免單次超高劑量攝取」；選擇酵母形態時，則著重「天然原型、溫和緩釋與長期無負擔」。帶您客觀解析背後的吸收機制與選購重點。",
+    "hashtags": "#全食物形態酵母 #足量均衡 #長效緩釋",
+    "url": "articles/whole-food-yeast-vs-synthetic.html",
+    "highlightBoxTitle": "營養型態與劑型選購 4 大關鍵",
+    "highlightItems": [
+      "游離態 vs 生物螯合",
+      "化學足量均衡勿超量",
+      "酵母天然溫和無負擔",
+      "人工緩釋 vs 生物緩釋"
+    ]
+  },
+  {
     "id": "deep-sleep-growth-rhythm",
     "featured": false,
     "category": "sleep",
