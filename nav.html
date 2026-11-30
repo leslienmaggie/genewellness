@@ -13,7 +13,19 @@
         <div class="hidden md:flex items-center space-x-1">
             <a href="index.html" class="nav-link">首頁</a>
             <a href="company.html" class="nav-link">關於</a>
-            <a href="https://drlesliechen.wordpress.com/" target="_blank" class="nav-link">新知</a>
+            
+            <!-- 電腦版「新知」下拉選單 -->
+            <div class="dropdown relative group">
+                <div class="nav-link cursor-pointer">新知 <span class="text-[10px] ml-1">▼</span></div>
+                <div class="dropdown-pc group-hover:block hidden absolute top-full left-0 bg-white shadow-lg rounded-md py-2 border border-gray-100 min-w-[200px]">
+                    <a href="blog.html" class="block px-4 py-2 text-sm text-gray-600 hover:bg-gray-50">成長科學專欄</a>
+                    <a href="https://drlesliechen.wordpress.com/" target="_blank" class="block px-4 py-2 text-sm text-gray-600 hover:bg-gray-50 flex items-center justify-between">
+                        <span>劍橋博士的基因醫學</span>
+                        <span class="text-xs text-gray-400">↗</span>
+                    </a>
+                </div>
+            </div>
+
             <a href="services.html" class="nav-link">商務</a>
             
             <div class="dropdown relative group">
@@ -54,7 +66,17 @@
         <div id="mobile-nav-panel" class="hidden absolute top-16 left-0 w-full bg-white border-b border-gray-100 px-6 py-4 shadow-xl z-50">
             <a href="index.html" class="mobile-row">首頁</a>
             <a href="company.html" class="mobile-row">關於</a>
-            <a href="https://drlesliechen.wordpress.com/" target="_blank" class="mobile-row">新知</a>
+            
+            <!-- 手機版「新知」展開項目 -->
+            <div id="mobile-news-trigger" class="mobile-row cursor-pointer">新知 <span style="font-size:10px;">▼</span></div>
+            <div id="mobile-news-box" class="hidden flex-col pl-4 bg-gray-50">
+                <a href="blog.html" class="mobile-row py-2 text-sm text-gray-600">成長科學專欄</a>
+                <a href="https://drlesliechen.wordpress.com/" target="_blank" class="mobile-row py-2 text-sm text-gray-600 flex items-center justify-between pr-4">
+                    <span>劍橋博士的基因醫學</span>
+                    <span class="text-xs text-gray-400">↗</span>
+                </a>
+            </div>
+
             <a href="services.html" class="mobile-row">商務</a>
             <div id="mobile-sub-trigger" class="mobile-row cursor-pointer">檢測 <span style="font-size:10px;">▼</span></div>
             <div id="mobile-sub-box" class="hidden flex-col pl-4 bg-gray-50">
