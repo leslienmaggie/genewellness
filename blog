@@ -55,7 +55,7 @@
 </head>
 <body class="antialiased selection:bg-morandi-sage selection:text-white">
 
-  <!-- 導覽列 Header（已套用健曜國際 Logo.jpg） -->
+  <!-- 導覽列 Header -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-morandi-sandDark">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
       <a href="index.html" class="flex items-center space-x-3 group">
@@ -80,7 +80,6 @@
 
   <!-- 專欄主視覺 Hero Banner -->
   <section class="bg-white border-b border-morandi-sandDark relative overflow-hidden">
-    <!-- 背景幾何DNA裝飾圓弧 -->
     <div class="absolute -right-24 -top-24 w-80 h-80 rounded-full bg-morandi-sageLight/60 pointer-events-none"></div>
     <div class="absolute -left-16 -bottom-20 w-64 h-64 rounded-full bg-morandi-blueLight/70 pointer-events-none"></div>
 
@@ -96,185 +95,222 @@
         在這裡，我們用淺顯易懂的實證科學，陪您看懂孩子的發育曲線、深層睡眠與全食物營養吸收關鍵。
       </p>
 
-      <!-- 分類篩選標籤列 -->
-      <div class="mt-8 flex flex-wrap items-center justify-center gap-2 sm:gap-2.5" id="category-filters">
-        <button data-filter="all" class="filter-btn active px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium border border-morandi-sandDark bg-white text-morandi-slate hover:border-morandi-sage transition cursor-pointer">
-          全部文章 (6)
-        </button>
-        <button data-filter="synergy" class="filter-btn px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium border border-morandi-sandDark bg-white text-morandi-slate hover:border-morandi-sage transition cursor-pointer">
-          協同營養與骨骼
-        </button>
-        <button data-filter="sleep" class="filter-btn px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium border border-morandi-sandDark bg-white text-morandi-slate hover:border-morandi-sage transition cursor-pointer">
-          深層睡眠科學
-        </button>
-        <button data-filter="nds" class="filter-btn px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium border border-morandi-sandDark bg-white text-morandi-slate hover:border-morandi-sage transition cursor-pointer">
-          全食物酵母原料
-        </button>
-        <button data-filter="vitality" class="filter-btn px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium border border-morandi-sandDark bg-white text-morandi-slate hover:border-morandi-sage transition cursor-pointer">
-          專注體力與保護力
-        </button>
-      </div>
+      <!-- 動態分類篩選標籤列（由 JavaScript 自動生成） -->
+      <div class="mt-8 flex flex-wrap items-center justify-center gap-2 sm:gap-2.5" id="category-filters"></div>
     </div>
   </section>
 
-  <!-- 文章列表主體區 -->
+  <!-- 文章列表主體區（自動由 articles.json 渲染） -->
   <main class="max-w-5xl mx-auto px-4 sm:px-6 py-10 sm:py-12">
-
-    <!-- 精選置頂文章 (第 1 篇) -->
-    <div class="article-card mb-10" data-category="synergy">
-      <a href="articles/calcium-is-not-enough.html" class="group block bg-white rounded-2xl border border-morandi-sandDark shadow-sm hover:shadow-md transition overflow-hidden">
-        <div class="grid grid-cols-1 md:grid-cols-12">
-          <!-- 左側莫蘭迪科學圖示區 -->
-          <div class="md:col-span-5 bg-gradient-to-br from-morandi-sageLight via-morandi-sand to-morandi-blueLight p-8 flex flex-col justify-between relative overflow-hidden">
-            <div class="flex items-center justify-between">
-              <span class="px-3 py-1 rounded-full text-xs font-bold bg-morandi-sage text-white tracking-wide">
-                ★ 必讀置頂
-              </span>
-              <span class="text-xs font-semibold text-morandi-sageDark">01 / 協同營養</span>
-            </div>
-            
-            <!-- 簡約科學概念視覺卡片 -->
-            <div class="my-6 bg-white/85 backdrop-blur-sm rounded-xl p-4 border border-white shadow-xs">
-              <div class="text-[11px] font-bold text-morandi-sage uppercase tracking-wider mb-2">骨骼發育 4 大協同拼圖</div>
-              <div class="grid grid-cols-2 gap-2 text-xs font-medium text-morandi-charcoal">
-                <div class="bg-morandi-sand px-2.5 py-1.5 rounded-lg">🦴 高吸收鈣 + 鎂</div>
-                <div class="bg-morandi-sand px-2.5 py-1.5 rounded-lg">☀️ 維生素 D + K2</div>
-                <div class="bg-morandi-blueLight px-2.5 py-1.5 rounded-lg">💤 離胺酸 / 色胺酸</div>
-                <div class="bg-morandi-blueLight px-2.5 py-1.5 rounded-lg">🌱 NDS® 酵母載體</div>
-              </div>
-            </div>
-
-            <div class="text-xs text-morandi-slate">閱讀時間約 4 分鐘</div>
-          </div>
-
-          <!-- 右側文字摘要區 -->
-          <div class="md:col-span-7 p-6 sm:p-8 flex flex-col justify-between">
-            <div>
-              <div class="flex items-center space-x-2 text-xs text-morandi-slate mb-2.5">
-                <span class="font-semibold text-morandi-sageDark">觀念破除 × 協同營養</span>
-                <span>•</span>
-                <span>2026.11.30</span>
-              </div>
-              <h2 class="text-xl sm:text-2xl font-bold text-morandi-charcoal group-hover:text-morandi-sage transition leading-snug mb-3">
-                只補鈣就夠了嗎？成長是一場「團隊合作」，解析骨骼發育的關鍵協同營養素
-              </h2>
-              <p class="text-sm text-morandi-slate leading-relaxed mb-5">
-                每天喝牛奶、吃鈣片，為什麼成長曲線還是停滯？因為缺乏維生素 D、K2 與鎂的協同導航，單方鈣質難以精準沉積。帶您看懂如何透過專利 NDS® 全生物酵母載體，打造完整無負擔的成長配方。
-              </p>
-            </div>
-
-            <div class="flex items-center justify-between pt-4 border-t border-morandi-sand">
-              <span class="text-xs font-medium text-morandi-slate">#全食物型態 #鈣鎂DK2 #NDS酵母</span>
-              <span class="inline-flex items-center text-sm font-semibold text-morandi-sage group-hover:translate-x-1 transition">
-                閱讀完整文章 <span class="ml-1">→</span>
-              </span>
-            </div>
-          </div>
-        </div>
-      </a>
+    
+    <!-- 載入中提示 -->
+    <div id="loading-state" class="text-center py-12 text-sm text-morandi-slate">
+      正在載入最新成長科學專欄文章...
     </div>
 
-    <!-- 其餘 5 篇專欄網格列表 -->
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="articles-grid">
+    <!-- 置頂精選文章容器 -->
+    <div id="featured-article-container" class="mb-10"></div>
 
-      <!-- 文章卡片 2：深層睡眠科學 -->
-      <article class="article-card bg-white rounded-2xl border border-morandi-sandDark shadow-sm hover:shadow-md transition flex flex-col justify-between overflow-hidden" data-category="sleep">
-        <div>
-          <div class="h-36 bg-morandi-blueLight p-5 flex flex-col justify-between border-b border-morandi-sandDark/50">
-            <div class="flex items-center justify-between">
-              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-white text-morandi-blue">
-                深層睡眠科學
-              </span>
-              <span class="text-xs font-bold text-morandi-blue/60">ARTICLE 02</span>
-            </div>
-            <div class="text-xs font-medium text-morandi-charcoal/80 bg-white/75 rounded-lg px-3 py-2">
-              🌙 色胺酸 → 血清素 → 褪黑激素 生理路徑支持
-            </div>
-          </div>
+    <!-- 一般文章卡片網格容器 -->
+    <div id="articles-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
 
-          <div class="p-6">
-            <div class="text-xs text-morandi-slate mb-2">2026.12.03 • 閱讀約 4 分鐘</div>
-            <h3 class="text-lg font-bold text-morandi-charcoal leading-snug mb-2.5 hover:text-morandi-sage transition">
-              <a href="articles/deep-sleep-growth-rhythm.html">
-                孩子晚睡、淺眠怎麼辦？揭密夜間「深層熟睡期」與生長節律的黃金關係
-              </a>
-            </h3>
-            <p class="text-sm text-morandi-slate line-clamp-3">
-              睡眠不只是休息，夜間進入深層睡眠時才是身體修復與發育最旺盛的時段。解析天然生理胺基酸（色胺酸）與酵母 B 群如何幫助孩子放鬆神經、穩固夜間睡眠品質。
-            </p>
-          </div>
+    <!-- 底部官方 LINE 諮詢導流橫幅 -->
+    <section class="mt-14 bg-white rounded-2xl border border-morandi-sandDark p-7 sm:p-10 shadow-sm relative overflow-hidden">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="text-center md:text-left max-w-xl">
+          <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-morandi-sageLight text-morandi-sageDark mb-3">
+            🌱 健曜國際一對一成長評估
+          </span>
+          <h2 class="text-xl sm:text-2xl font-bold text-morandi-charcoal mb-2.5">
+            每個孩子的成長節奏都獨一無二
+          </h2>
+          <p class="text-sm text-morandi-slate leading-relaxed">
+            不確定孩子目前處於哪個發育階段，或該如何搭配飲食與全食物營養？加入官方 LINE 好友（ID: @394kplur），留下孩子的年齡與目前最在意的狀況，由專業團隊為您提供專屬建議。
+          </p>
         </div>
 
-        <div class="px-6 pb-6 pt-2 flex items-center justify-between">
-          <span class="text-[11px] text-morandi-slate">#深層睡眠 #色胺酸</span>
-          <a href="articles/deep-sleep-growth-rhythm.html" class="text-xs font-semibold text-morandi-sage hover:text-morandi-sageDark">
-            閱讀全文 →
+        <div class="shrink-0 flex flex-col sm:flex-row gap-3 w-full md:w-auto">
+          <a href="https://lin.ee/P1Ck99q" 
+             target="_blank" rel="noopener noreferrer"
+             class="px-6 py-3.5 rounded-xl bg-morandi-sage hover:bg-morandi-sageDark text-white font-semibold text-sm shadow-sm transition text-center">
+            💬 開啟 LINE 專人諮詢 →
+          </a>
+          <a href="growthdetail.html" 
+             class="px-5 py-3.5 rounded-xl bg-morandi-sand hover:bg-morandi-sandDark/60 text-morandi-charcoal font-medium text-sm transition text-center">
+            查看成長檢測方案
           </a>
         </div>
-      </article>
+      </div>
+    </section>
 
-      <!-- 文章卡片 3：全食物酵母原料 -->
-      <article class="article-card bg-white rounded-2xl border border-morandi-sandDark shadow-sm hover:shadow-md transition flex flex-col justify-between overflow-hidden" data-category="nds">
-        <div>
-          <div class="h-36 bg-morandi-sageLight p-5 flex flex-col justify-between border-b border-morandi-sandDark/50">
-            <div class="flex items-center justify-between">
-              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-white text-morandi-sageDark">
-                全食物酵母原料
-              </span>
-              <span class="text-xs font-bold text-morandi-sage/60">ARTICLE 03</span>
+  </main>
+
+  <!-- 頁尾 Footer -->
+  <footer class="bg-white border-t border-morandi-sandDark mt-12 py-10 text-center text-xs text-morandi-slate">
+    <div class="max-w-5xl mx-auto px-4 space-y-2">
+      <p class="font-semibold text-morandi-charcoal text-sm">健曜國際有限公司 GeneWellness International Co., Ltd.</p>
+      <p>新北市林口區（經濟部林口新創園 A6 棟）｜客服信箱：sales.genewellness@gmail.com</p>
+      <p class="text-[11px] text-morandi-slate/80 pt-2">
+        ※ 本專欄內容僅供日常營養與健康知識參考，一般食品與營養補充品不具醫療效能，如有特殊生理狀況請諮詢專業醫師或營養師。
+      </p>
+      <p class="pt-2">&copy; 2026 GeneWellness. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- 自動讀取 articles.json 並渲染頁面腳本 -->
+  <script>
+    const CATEGORY_MAP = [
+      { key: 'all', label: '全部文章' },
+      { key: 'synergy', label: '協同營養與骨骼' },
+      { key: 'sleep', label: '深層睡眠科學' },
+      { key: 'nds', label: '全食物酵母原料' },
+      { key: 'vitality', label: '專注體力與保護力' }
+    ];
+
+    const CARD_THEME = {
+      synergy: { bg: 'bg-morandi-blueLight/80', badgeText: 'text-morandi-blue', indexText: 'text-morandi-blue/60' },
+      sleep: { bg: 'bg-morandi-blueLight', badgeText: 'text-morandi-blue', indexText: 'text-morandi-blue/60' },
+      nds: { bg: 'bg-morandi-sageLight', badgeText: 'text-morandi-sageDark', indexText: 'text-morandi-sage/60' },
+      vitality: { bg: 'bg-morandi-yellowLight', badgeText: 'text-morandi-charcoal', indexText: 'text-morandi-charcoal/40' }
+    };
+
+    let allArticles = [];
+    let currentFilter = 'all';
+
+    async function initBlog() {
+      try {
+        // 加入時間戳避免瀏覽器快取舊的 JSON
+        const response = await fetch(`articles.json?v=${new Date().getTime()}`);
+        if (!response.ok) throw new Error('無法讀取 articles.json');
+        allArticles = await response.json();
+
+        document.getElementById('loading-state').style.display = 'none';
+        renderFilterButtons();
+        renderArticles();
+      } catch (error) {
+        document.getElementById('loading-state').innerHTML = 
+          '文章載入中或尚未建立 articles.json 清單檔，請確認根目錄已上傳 articles.json。';
+        console.error(error);
+      }
+    }
+
+    function renderFilterButtons() {
+      const filterContainer = document.getElementById('category-filters');
+      filterContainer.innerHTML = CATEGORY_MAP.map(cat => {
+        const count = cat.key === 'all' 
+          ? allArticles.length 
+          : allArticles.filter(a => a.category === cat.key).length;
+        const activeClass = currentFilter === cat.key ? 'active' : '';
+        return `
+          <button onclick="setFilter('${cat.key}')" 
+                  class="filter-btn ${activeClass} px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium border border-morandi-sandDark bg-white text-morandi-slate hover:border-morandi-sage transition cursor-pointer">
+            ${cat.label} (${count})
+          </button>
+        `;
+      }).join('');
+    }
+
+    function setFilter(categoryKey) {
+      currentFilter = categoryKey;
+      renderFilterButtons();
+      renderArticles();
+    }
+
+    function renderArticles() {
+      const featuredContainer = document.getElementById('featured-article-container');
+      const gridContainer = document.getElementById('articles-grid');
+
+      const filtered = currentFilter === 'all' 
+        ? allArticles 
+        : allArticles.filter(a => a.category === currentFilter);
+
+      // 找出置頂文章（僅在全部或符合該分類時顯示置頂大卡）
+      const featuredArticle = filtered.find(a => a.featured);
+      const normalArticles = filtered.filter(a => a !== featuredArticle);
+
+      if (featuredArticle) {
+        const highlightGrid = (featuredArticle.highlightItems || []).map((item, idx) => {
+          const boxBg = idx < 2 ? 'bg-morandi-sand' : 'bg-morandi-blueLight';
+          return `<div class="${boxBg} px-2.5 py-1.5 rounded-lg">${item}</div>`;
+        }).join('');
+
+        featuredContainer.innerHTML = `
+          <a href="${featuredArticle.url}" class="group block bg-white rounded-2xl border border-morandi-sandDark shadow-sm hover:shadow-md transition overflow-hidden">
+            <div class="grid grid-cols-1 md:grid-cols-12">
+              <div class="md:col-span-5 bg-gradient-to-br from-morandi-sageLight via-morandi-sand to-morandi-blueLight p-8 flex flex-col justify-between relative overflow-hidden">
+                <div class="flex items-center justify-between">
+                  <span class="px-3 py-1 rounded-full text-xs font-bold bg-morandi-sage text-white tracking-wide">★ 必讀置頂</span>
+                  <span class="text-xs font-semibold text-morandi-sageDark">${featuredArticle.categoryName}</span>
+                </div>
+                <div class="my-6 bg-white/85 backdrop-blur-sm rounded-xl p-4 border border-white shadow-xs">
+                  <div class="text-[11px] font-bold text-morandi-sage uppercase tracking-wider mb-2">${featuredArticle.highlightBoxTitle || '核心重點速覽'}</div>
+                  <div class="grid grid-cols-2 gap-2 text-xs font-medium text-morandi-charcoal">${highlightGrid}</div>
+                </div>
+                <div class="text-xs text-morandi-slate">${featuredArticle.readTime}</div>
+              </div>
+              <div class="md:col-span-7 p-6 sm:p-8 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center space-x-2 text-xs text-morandi-slate mb-2.5">
+                    <span class="font-semibold text-morandi-sageDark">${featuredArticle.subTag || featuredArticle.categoryName}</span>
+                    <span>•</span>
+                    <span>${featuredArticle.date}</span>
+                  </div>
+                  <h2 class="text-xl sm:text-2xl font-bold text-morandi-charcoal group-hover:text-morandi-sage transition leading-snug mb-3">
+                    ${featuredArticle.title}
+                  </h2>
+                  <p class="text-sm text-morandi-slate leading-relaxed mb-5">${featuredArticle.summary}</p>
+                </div>
+                <div class="flex items-center justify-between pt-4 border-t border-morandi-sand">
+                  <span class="text-xs font-medium text-morandi-slate">${featuredArticle.hashtags || ''}</span>
+                  <span class="inline-flex items-center text-sm font-semibold text-morandi-sage group-hover:translate-x-1 transition">
+                    閱讀完整文章 <span class="ml-1">→</span>
+                  </span>
+                </div>
+              </div>
             </div>
-            <div class="text-xs font-medium text-morandi-charcoal/80 bg-white/75 rounded-lg px-3 py-2">
-              🔬 專利 NDS® 生物同化技術 vs. 化學合成單方
-            </div>
-          </div>
-
-          <div class="p-6">
-            <div class="text-xs text-morandi-slate mb-2">2026.12.07 • 閱讀約 5 分鐘</div>
-            <h3 class="text-lg font-bold text-morandi-charcoal leading-snug mb-2.5 hover:text-morandi-sage transition">
-              <a href="articles/whole-food-yeast-vs-synthetic.html">
-                化學合成 vs. 全食物酵母載體：為什麼孩子吃的營養素「吸收率」差這麼多？
-              </a>
-            </h3>
-            <p class="text-sm text-morandi-slate line-clamp-3">
-              教家長看懂保健品背後的成分表！深入拆解專利 NDS® 全生物酵母載體如何將維生素與礦物質轉化為蛋白質胜肽型態，實現高生物利用率與空腹無負擔的溫和體驗。
-            </p>
-          </div>
-        </div>
-
-        <div class="px-6 pb-6 pt-2 flex items-center justify-between">
-          <span class="text-[11px] text-morandi-slate">#生物利用率 #成分判讀</span>
-          <a href="articles/whole-food-yeast-vs-synthetic.html" class="text-xs font-semibold text-morandi-sage hover:text-morandi-sageDark">
-            閱讀全文 →
           </a>
-        </div>
-      </article>
+        `;
+      } else {
+        featuredContainer.innerHTML = '';
+      }
 
-      <!-- 文章卡片 4：專注力與運動表現 -->
-      <article class="article-card bg-white rounded-2xl border border-morandi-sandDark shadow-sm hover:shadow-md transition flex flex-col justify-between overflow-hidden" data-category="vitality">
-        <div>
-          <div class="h-36 bg-morandi-yellowLight p-5 flex flex-col justify-between border-b border-morandi-sandDark/50">
-            <div class="flex items-center justify-between">
-              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-white text-morandi-charcoal">
-                專注體力與保護力
-              </span>
-              <span class="text-xs font-bold text-morandi-charcoal/40">ARTICLE 04</span>
+      gridContainer.innerHTML = normalArticles.map((article, idx) => {
+        const theme = CARD_THEME[article.category] || CARD_THEME.nds;
+        const articleNum = String(idx + (featuredArticle ? 2 : 1)).padStart(2, '0');
+        return `
+          <article class="bg-white rounded-2xl border border-morandi-sandDark shadow-sm hover:shadow-md transition flex flex-col justify-between overflow-hidden">
+            <div>
+              <div class="h-36 ${theme.bg} p-5 flex flex-col justify-between border-b border-morandi-sandDark/50">
+                <div class="flex items-center justify-between">
+                  <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-white ${theme.badgeText}">
+                    ${article.categoryName}
+                  </span>
+                  <span class="text-xs font-bold ${theme.indexText}">ARTICLE ${articleNum}</span>
+                </div>
+                <div class="text-xs font-medium text-morandi-charcoal/80 bg-white/75 rounded-lg px-3 py-2 truncate">
+                  ${article.highlightBoxTitle || article.subTag || article.categoryName}
+                </div>
+              </div>
+              <div class="p-6">
+                <div class="text-xs text-morandi-slate mb-2">${article.date} • ${article.readTime}</div>
+                <h3 class="text-lg font-bold text-morandi-charcoal leading-snug mb-2.5 hover:text-morandi-sage transition">
+                  <a href="${article.url}">${article.title}</a>
+                </h3>
+                <p class="text-sm text-morandi-slate line-clamp-3">${article.summary}</p>
+              </div>
             </div>
-            <div class="text-xs font-medium text-morandi-charcoal/80 bg-white/75 rounded-lg px-3 py-2">
-              ⚡ 完整酵母 B 群 + 膽鹼 + 離胺酸 日間能量應援
-            </div>
-          </div>
-
-          <div class="p-6">
-            <div class="text-xs text-morandi-slate mb-2">2026.12.10 • 閱讀約 4 分鐘</div>
-            <h3 class="text-lg font-bold text-morandi-charcoal leading-snug mb-2.5 hover:text-morandi-sage transition">
-              <a href="articles/focus-and-sports-stamina.html">
-                上課容易分心、運動一下就喊累？破解學童「能量代謝」與體力續航的營養密碼
+            <div class="px-6 pb-6 pt-2 flex items-center justify-between">
+              <span class="text-[11px] text-morandi-slate">${article.hashtags || ''}</span>
+              <a href="${article.url}" class="text-xs font-semibold text-morandi-sage hover:text-morandi-sageDark">
+                閱讀全文 →
               </a>
-            </h3>
-            <p class="text-sm text-morandi-slate line-clamp-3">
-              白天動得夠、專注度高，晚上才睡得香、長得穩！解析完整 B 群、膽鹼與離胺酸如何支持大腦思緒清晰與肌肉能量代謝，成為校隊與學齡孩子的日常後盾。
-            </p>
-          </div>
-        </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
 
-        <div class="px-6 pb
+    initBlog();
+  </script>
+</body>
+</html>
