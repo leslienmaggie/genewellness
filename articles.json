@@ -1,5 +1,25 @@
 [
   {
+    "id": "growth-endocrine-nutrition-blood-test",
+    "featured": false,
+    "category": "synergy",
+    "categoryName": "協同營養與骨骼",
+    "subTag": "精準追蹤 × 血液指標解析",
+    "date": "2026.12.10",
+    "readTime": "閱讀時間約 5 分鐘",
+    "title": "看懂成長科學數據：解析兒童與青少年的「內分泌生長軸」與「維生素礦物質」血液指標",
+    "summary": "定期記錄身高曲線能看見外在的成長速度，而透過科學化的血液檢測，則能進一步了解體內的「營養儲備」、「骨骼代謝狀態」與「內分泌生長軸節律」。本篇完整整理 12 項與成長發育密切相關的核心血液指標，協助家長更客觀地掌握孩子的生理現況。",
+    "hashtags": "#成長追蹤血液檢測 #IGF1 #維生素礦物質",
+    "url": "articles/growth-endocrine-nutrition-blood-test.html",
+    "highlightBoxTitle": "成長評估 3 大類血液核心指標",
+    "highlightItems": [
+      "血液常規 CBC 與鐵蛋白",
+      "鈣磷 ALP 維生素D與鋅",
+      "IGF-1 與甲狀腺功能",
+      "青春期性腺軸 LH E2 T"
+    ]
+  },
+  {
     "id": "whole-food-yeast-vs-synthetic",
     "featured": false,
     "category": "nds",
