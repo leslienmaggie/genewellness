@@ -140,6 +140,26 @@
     ]
   },
   {
+    "id": "precocious-puberty-causes",
+    "featured": true,
+    "category": "endocrine",
+    "categoryName": "內分泌與作息",
+    "subTag": "成因解析 × 臨床分類",
+    "date": "2026.11.30",
+    "readTime": "閱讀時間約 5 分鐘",
+    "title": "為什麼現在孩子越來越早熟？解析性早熟 4 大可能原因與「真性 vs. 假性」關鍵差異",
+    "summary": "女生 8 歲前胸部發育、男生 9 歲前睪丸變大，就是性早熟警訊！臨床上性早熟分為中樞性（真性）與周邊性（假性），背後往往與體脂過高、熬夜藍光、環境荷爾蒙及外源性補品多重交織有關。帶您一次看懂 4 大成因與正確評估路徑。",
+    "hashtags": "#性早熟原因 #真性與假性性早熟 #骨齡守護",
+    "url": "articles/precocious-puberty-causes.html",
+    "highlightBoxTitle": "性早熟 4 大關鍵成因",
+    "highlightItems": [
+      "體脂過高與瘦素刺激",
+      "晚睡藍光削弱褪黑激素",
+      "環境荷爾蒙長期累積",
+      "外源性補品與遺傳病理因素"
+    ]
+  },
+  {
     "id": "zinc",
     "featured": true,
     "category": "nutrition",
