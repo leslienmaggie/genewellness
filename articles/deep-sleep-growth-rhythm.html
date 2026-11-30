@@ -4,23 +4,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <title>孩子晚睡、淺眠怎麼辦？揭密夜間「深層熟睡期」與生長節律的黃金關係 | 劍橋博士基因檢驗</title>
-    <meta name="description" content="睡眠不只是休息，夜間進入深層睡眠時才是身體修復與發育最旺盛的時段。深入解析天然生理胺基酸（色胺酸）與全食物酵母 B 群、鎂如何支持生理睡眠路徑，幫助孩子穩固夜間睡眠品質。">
-    <meta name="keywords" content="深層睡眠, 孩子晚睡淺眠, 生長節律, 色胺酸, 血清素, 褪黑激素, NDS全生物酵母載體, 健曜國際">
+    <title>孩子晚睡、淺眠怎麼辦？揭密「核心體溫調節」與酵母甘胺酸的深層熟睡機制 | 成長科學專欄 | 劍橋博士基因檢驗</title>
+    <meta name="description" content="進入深層睡眠的必要條件是核心體溫下降。深入解析酵母甘胺酸（S-Glycine）如何透過末梢血管擴張散熱、生物螯合緩釋吸收與天然 B6、鎂輔因子協同，幫助青少年與高壓族群優化慢波睡眠結構。">
+    <meta name="keywords" content="深層睡眠, 酵母甘胺酸, S-Glycine, 核心體溫調節, 慢波睡眠, SWS, 生物螯合緩釋, 健曜國際">
 
-    <!-- GitHub Actions 自動化總覽頁讀取標籤 (請勿刪除) -->
+    <!-- 自動化文章清單抓取用 Meta 標籤（已清除小圖示，供 build_articles.py 讀取） -->
+    <meta name="article:featured" content="false">
     <meta name="article:category" content="sleep">
     <meta name="article:categoryName" content="深層睡眠科學">
     <meta name="article:subTag" content="睡眠科學 × 生長節律">
     <meta name="article:date" content="2026.12.03">
     <meta name="article:readTime" content="閱讀時間約 4 分鐘">
-    <meta name="article:hashtags" content="#深層睡眠 #色胺酸 #生理節律">
-    <meta name="article:featured" content="false">
-    <meta name="article:highlightTitle" content="色胺酸 → 血清素 → 褪黑激素 生理路徑支持">
+    <meta name="article:hashtags" content="#深層睡眠 #酵母甘胺酸 #核心體溫調節">
+    <meta name="article:highlightTitle" content="酵母甘胺酸深睡 4 大科學機制">
+    <meta name="article:highlightItems" content="核心體溫下降散熱 | 生物螯合緩釋吸收 | B6與鎂輔因子協同 | 優化慢波睡眠SWS">
 
     <link rel="icon" href="https://www.genewellness.com.tw/favicon.ico" type="image/x-icon">
     <link rel="icon" href="https://www.genewellness.com.tw/images/og-logo.png" type="image/png">
     <link rel="apple-touch-icon" href="https://www.genewellness.com.tw/images/og-logo.png">
+
+    <meta property="og:title" content="孩子晚睡、淺眠怎麼辦？揭密「核心體溫調節」與酵母甘胺酸的深層熟睡機制">
+    <meta property="og:description" content="進入深層睡眠的必要條件是核心體溫下降。帶您看懂酵母甘胺酸如何透過溫和緩釋與天然輔因子協同，幫助大腦切換至深層修復模式。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.genewellness.com.tw/articles/deep-sleep-growth-rhythm.html">
+    <meta property="og:image" content="https://www.genewellness.com.tw/images/og-logo.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
 
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -29,6 +38,7 @@
         html { scroll-behavior: smooth; }
         body { font-family: 'Noto Sans TC', sans-serif; -webkit-font-smoothing: antialiased; color: #1a1a1a; background-color: #ffffff; }
         
+        /* 全站導覽列通用樣式（與 founder.html 完全一致） */
         .nav-link { padding: 8px 12px; font-size: 15px; color: #727272; transition: all 0.2s; white-space: nowrap; cursor: pointer; text-decoration: none; }
         .nav-link:hover { color: #000; }
         .nav-link.active { background-color: #EBEBEB; color: #1a1a1a; font-weight: 500; border-radius: 4px; }
@@ -46,210 +56,197 @@
         @media (min-width: 768px) { .logo-banner { height: 35px; } }
     </style>
 </head>
-<body id="top" class="flex flex-col min-h-screen">
-    <!-- 頂部閱讀進度條 -->
-    <div class="fixed top-0 left-0 w-full h-[3px] bg-gray-100 z-50">
-        <div id="reading-progress" class="h-full bg-[#6D8299] transition-all duration-150" style="width: 0%;"></div>
-    </div>
-
-    <!-- 導覽列 -->
-    <header class="sticky top-0 z-40 bg-white border-b border-gray-100">
-        <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
-            <a href="../index.html" class="flex items-center">
-                <img src="../健曜國際 Logo.jpg" alt="健曜國際 GeneWellness" class="logo-banner object-contain">
-            </a>
-            <nav class="hidden md:flex items-center space-x-2">
-                <a href="../index.html" class="nav-link">首頁</a>
-                <a href="../growthdetail.html" class="nav-link">成長檢測</a>
-                <a href="../blog.html" class="nav-link active">成長專欄</a>
-                <a href="../founder.html" class="nav-link">關於創始人</a>
-                <a href="../company.html" class="nav-link">關於我們</a>
-            </nav>
-            <a href="../blog.html" class="md:hidden text-xs text-[#727272] hover:text-black tracking-wider">
-                ← 返回專欄
-            </a>
-        </div>
-    </header>
+<body class="flex flex-col min-h-screen">
+    <!-- 自動載入全站共用導覽列 -->
+    <div id="nav-placeholder"></div>
 
     <main class="flex-grow">
-        <!-- 文章版頭區 -->
-        <section class="max-w-3xl mx-auto px-6 pt-12 pb-8 md:pt-16">
-            <div class="flex items-center space-x-2 text-xs text-gray-400 tracking-widest uppercase mb-4">
-                <a href="../blog.html" class="hover:text-black transition">成長科學專欄</a>
-                <span>/</span>
-                <span class="text-[#6D8299] font-medium">睡眠科學 × 生長節律</span>
-            </div>
-
-            <h1 class="text-2xl md:text-3xl font-bold text-[#1a1a1a] leading-[1.5] tracking-wider mb-6">
-                孩子晚睡、淺眠怎麼辦？揭密夜間「深層熟睡期」與生長節律的黃金關係
-            </h1>
-
-            <div class="flex items-center space-x-4 text-xs text-gray-400 font-light tracking-wider pb-8 border-b border-gray-100">
-                <span>發布日期：2026.12.03</span>
-                <span>•</span>
-                <span>閱讀時間約 4 分鐘</span>
-            </div>
-
-            <!-- 引言 -->
-            <p class="mt-8 text-base md:text-[17px] text-[#333333] font-light leading-[2.1]">
-                許多家長每天精心準備高蛋白晚餐，卻忽略了決定營養轉化效率的另一個關鍵——<strong class="font-bold text-[#1a1a1a]">夜間的深層睡眠品質</strong>。現代學童普遍面臨課業寫到深夜、睡前使用 3C 產品等問題，即使躺上床，大腦仍處於淺眠易醒的狀態，無形中錯過了夜間最寶貴的生理修復節律。
-            </p>
-
-            <!-- 科學重點摘要框 -->
-            <div class="mt-8 p-6 md:p-8 bg-[#F5F5F5] border-l-2 border-[#6D8299]">
-                <p class="text-xs font-bold tracking-[0.2em] text-[#6D8299] uppercase mb-4">KEY TAKEAWAYS / 本篇科學重點</p>
-                <ul class="space-y-3 text-sm text-[#333333] font-light leading-[1.9]">
-                    <li><strong class="font-medium text-[#1a1a1a]">01. 睡著不等於深睡：</strong>只有進入深層熟睡期（慢波睡眠），身體的組織修復與成長節律才會達到高峰。</li>
-                    <li><strong class="font-medium text-[#1a1a1a]">02. 天然睡眠轉換路徑：</strong>人體需要充足的「色胺酸」搭配維生素 B6 與鎂，才能順暢合成血清素與褪黑激素。</li>
-                    <li><strong class="font-medium text-[#1a1a1a]">03. 日夜節律協同配方：</strong>透過 <strong class="font-medium text-[#1a1a1a]">NDS® 全生物酵母複合物</strong>提供溫和天然的胺基酸與輔助營養素，幫助孩子自然放鬆入睡。</li>
-                </ul>
-            </div>
-        </section>
-
-        <!-- 文章正文區 -->
-        <article class="max-w-3xl mx-auto px-6 pb-16 space-y-12 text-base text-[#333333] font-light leading-[2.1]">
-            
-            <!-- 第一節 -->
-            <section class="space-y-5">
-                <h2 class="text-xl font-bold text-[#1a1a1a] tracking-wider">
-                    一、 睡眠不只是大腦關機，更是夜間成長的啟動鍵
-                </h2>
-                <p>
-                    在白天活動與學習時，孩子攝取的營養大多優先供應給大腦思考與肌肉運動；唯有等到夜晚進入穩定的睡眠狀態後，身體才會將資源切換至<strong class="font-medium text-[#1a1a1a]">「修復與建構模式」</strong>。
-                </p>
-                <p>
-                    人的睡眠週期由淺眠期、深層熟睡期（Slow-Wave Sleep）與快速動眼期交替組成。其中，<strong class="font-medium text-[#1a1a1a]">入睡後的前 2 至 3 個小時，是整晚深層睡眠比例最集中的黃金時段</strong>。如果孩子經常超過 11 點才上床，或是翻來覆去難以進入深睡，就會大幅壓縮夜間生理節律發揮作用的窗口。
-                </p>
-            </section>
-
-            <!-- 第二節：睡不沉的原因 -->
-            <section class="space-y-5">
-                <h2 class="text-xl font-bold text-[#1a1a1a] tracking-wider">
-                    二、 為什麼孩子明明很累，卻還是翻來覆去睡不沉？
-                </h2>
-                <p>
-                    除了環境光線與睡前螢幕藍光的干擾之外，日常飲食中<strong class="font-medium text-[#1a1a1a]">「神經放鬆營養素」攝取不足</strong>，也是造成現代學童淺眠、多夢或半夜容易醒來的常見原因：
-                </p>
-
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
-                    <div class="p-6 bg-[#FAFAFA] border border-gray-200 rounded-sm">
-                        <p class="text-xs font-medium text-[#6D8299] tracking-wider mb-1.5">影響因子 01｜交感神經過度緊繃</p>
-                        <h3 class="text-base font-bold text-[#1a1a1a] tracking-wide mb-2.5">白天課業與情緒累積未釋放</h3>
-                        <p class="text-sm text-[#333333] font-light leading-[1.9]">
-                            白天緊湊的學習節奏與課後才藝，若缺乏足夠的礦物質鎂與 B 群協助調節神經系統，到了晚上身體仍維持在緊繃備戰狀態，難以切換為副交感神經主導的放鬆模式。
-                        </p>
-                    </div>
-
-                    <div class="p-6 bg-[#FAFAFA] border border-gray-200 rounded-sm">
-                        <p class="text-xs font-medium text-[#6D8299] tracking-wider mb-1.5">影響因子 02｜夜間生理合成原料不足</p>
-                        <h3 class="text-base font-bold text-[#1a1a1a] tracking-wide mb-2.5">關鍵必需胺基酸攝取不均</h3>
-                        <p class="text-sm text-[#333333] font-light leading-[1.9]">
-                            挑食、偏愛精緻澱粉的孩子，容易缺乏特定天然胺基酸（如色胺酸），導致傍晚開始體內自然轉換睡眠節律因子的速度變慢，出現越晚精神越亢奮的現象。
-                        </p>
-                    </div>
+        <!-- 麵包屑與文章標頭區 -->
+        <article>
+            <header class="max-w-3xl mx-auto px-6 pt-10 pb-8 md:pt-16 md:pb-12 border-b border-gray-100">
+                <div class="mb-6">
+                    <a href="../blog.html" class="inline-flex items-center text-xs text-[#727272] hover:text-[#1a1a1a] tracking-wider transition">
+                        ← 返回成長科學專欄
+                    </a>
                 </div>
-            </section>
 
-            <!-- 第三節：天然生理睡眠路徑解析 -->
-            <section class="space-y-5">
-                <h2 class="text-xl font-bold text-[#1a1a1a] tracking-wider">
-                    三、 認識人體天然的「三階段生理睡眠路徑」
-                </h2>
-                <p>
-                    成長期的孩子絕對不適合依賴外來鎮靜或人工合成成分，最理想的方式是<strong class="font-medium text-[#1a1a1a]">提供充足的天然營養原料，讓身體自主啟動正常的生理節律</strong>。這條天然轉換鏈包含三個緊密相扣的步驟：
-                </p>
-
-                <!-- 三步驟結構框 -->
-                <div class="bg-[#FAFAFA] border border-gray-200 p-6 md:p-8 space-y-6 rounded-sm">
-                    <div class="border-b border-gray-200 pb-5">
-                        <p class="text-xs font-bold tracking-[0.15em] text-[#6D8299] uppercase mb-1">STEP 01｜源頭原料</p>
-                        <h3 class="text-base font-bold text-[#1a1a1a] mb-2">天然色胺酸（L-Tryptophan）</h3>
-                        <p class="text-sm text-[#333333] font-light leading-[1.9]">
-                            色胺酸是人體無法自行合成、必須透過飲食與營養補充獲取的必需胺基酸，也是啟動整條夜間放鬆路徑的起點。
-                        </p>
-                    </div>
-
-                    <div class="border-b border-gray-200 pb-5">
-                        <p class="text-xs font-bold tracking-[0.15em] text-[#6D8299] uppercase mb-1">STEP 02｜日間情緒與穩定核心</p>
-                        <h3 class="text-base font-bold text-[#1a1a1a] mb-2">血清素（Serotonin）轉換</h3>
-                        <p class="text-sm text-[#333333] font-light leading-[1.9]">
-                            色胺酸在全食物維生素 B6、菸鹼素與礦物質鎂的輔酶協助下，於白天轉化為血清素，幫助孩子維持白天情緒穩定、專注力集中，並為夜晚的睡眠節律做好準備。
-                        </p>
-                    </div>
-
-                    <div>
-                        <p class="text-xs font-bold tracking-[0.15em] text-[#6B8278] uppercase mb-1">STEP 03｜夜間深睡節律訊號</p>
-                        <h3 class="text-base font-bold text-[#1a1a1a] mb-2">自然銜接夜間熟睡週期</h3>
-                        <p class="text-sm text-[#333333] font-light leading-[1.9]">
-                            當傍晚光線轉暗，白天累積的血清素便會自然轉化為調節生理時鐘的關鍵因子，引導孩子順暢進入深層熟睡期，讓夜間骨骼與組織獲得完整修復。
-                        </p>
-                    </div>
+                <div class="flex flex-wrap items-center gap-2 text-xs text-gray-400 tracking-wider mb-4">
+                    <span class="px-2.5 py-1 bg-[#EBF0ED] text-[#6B8278] font-medium rounded-sm">
+                        深層睡眠科學
+                    </span>
+                    <span>•</span>
+                    <span>閱讀時間約 4 分鐘</span>
                 </div>
-            </section>
 
-            <!-- 第四節：NDS 全食物配方與結語 -->
-            <section class="space-y-5">
-                <h2 class="text-xl font-bold text-[#1a1a1a] tracking-wider">
-                    四、 日夜接力：用全食物酵母複合物養出「睡得好、長得穩」的體質
-                </h2>
-                <p>
-                    這正是我們在設計成長營養配方時，堅持將<strong class="font-medium text-[#1a1a1a]">「骨骼核心營養（高吸收鈣、鎂、維生素 D、K2）」</strong>與<strong class="font-medium text-[#1a1a1a]">「天然生理胺基酸（色胺酸、離胺酸）及完整全食物 B 群」</strong>整合於同一套 <strong class="font-medium text-[#1a1a1a]">NDS® 全生物酵母載體</strong>的原因。
+                <h1 class="text-2xl md:text-3xl font-bold text-[#1a1a1a] leading-[1.5] tracking-wide mb-5">
+                    孩子晚睡、淺眠怎麼辦？揭密「核心體溫調節」與酵母甘胺酸的深層熟睡機制
+                </h1>
+
+                <p class="text-base text-[#727272] font-light leading-[1.9]">
+                    人體進入深層睡眠的必要條件，就是「核心體溫下降」。深入解析酵母甘胺酸（S-Glycine）如何透過末梢散熱訊號、生物螯合緩釋吸收與天然輔因子協同，幫助大腦從白天的緊繃狀態順利切換至夜間深層修復模式。
                 </p>
-                <p>
-                    透過專利酵母生物同化技術，這些營養素以貼近天然食物的蛋白質胜肽型態存在，溫和不刺激腸胃，也不會造成依賴性。白天支援孩子的學習專注與能量代謝，夜晚則溫和陪伴孩子進入深層熟睡，真正實現日夜協同的完整成長支持。
-                </p>
-            </section>
+            </header>
+
+            <!-- 文章內文區塊 -->
+            <div class="max-w-3xl mx-auto px-6 py-10 md:py-14 space-y-12 text-[#333333] text-base font-light leading-[2]">
+                
+                <!-- 前言導讀 -->
+                <section class="space-y-4">
+                    <p>
+                        許多成長期青少年與課業高壓族群，明明白天活動量大、身體已經感到疲憊，晚上躺在床上卻依然翻來覆去難以入睡，或是睡眠淺、早上起床伴隨明顯的起床氣與腦霧感。
+                    </p>
+                    <p>
+                        從生理學角度來看，睡得好不好不僅取決於躺床時間，更關鍵的是大腦是否接收到明確的<strong>「生理關機訊號」</strong>，以及營養素能否在整晚睡眠期間維持穩定且溫和的節律支持。
+                    </p>
+                </section>
+
+                <!-- 第一章：核心體溫調節機制 -->
+                <section class="space-y-4">
+                    <p class="text-xs text-[#6B8278] font-medium tracking-[0.15em] uppercase">
+                        PART 01 / 核心體溫調節機制 (Thermoregulation)
+                    </p>
+                    <h2 class="text-xl font-bold text-[#1a1a1a] tracking-wide">
+                        手腳溫暖、核心降溫，才是啟動深層睡眠的關鍵開關
+                    </h2>
+                    <p>
+                        人體進入深層睡眠的必要生理條件，就是<strong>核心體溫（Core Body Temperature）自然下降</strong>。甘胺酸（Glycine）在體內扮演重要的抑制性神經傳導物質，能透過精準的體溫調節機制引導大腦進入休息狀態：
+                    </p>
+                    <ul class="list-disc pl-5 space-y-2.5 text-[#333333]">
+                        <li><strong>血管擴張</strong>：甘胺酸攝入後，會作用於大腦的 NMDA 受體，促使手腳等末梢血管自然擴張。</li>
+                        <li><strong>散熱效應</strong>：當末梢血流量增加，身體內部的多餘熱量會更有效地透過手腳散發出去，促使核心體溫平穩下降。</li>
+                        <li><strong>入睡信號</strong>：S-Glycine 透過模擬這項自然的生理降溫訊號，幫助大腦快速從清醒狀態切換進入「關機模式」，縮短入睡前的輾轉時間。</li>
+                    </ul>
+                </section>
+
+                <!-- 第二章：生物螯合緩釋 & 輔因子協同 -->
+                <section class="space-y-5">
+                    <p class="text-xs text-[#6B8278] font-medium tracking-[0.15em] uppercase">
+                        PART 02 / 酵母載體的吸收與協同優勢
+                    </p>
+                    <h2 class="text-xl font-bold text-[#1a1a1a] tracking-wide">
+                        為什麼選擇「全生物酵母型態」而非一般化學合成單方？
+                    </h2>
+                    <p>
+                        市售一般的合成胺基酸屬於純化「游離態」，雖然進入體內吸收速度快，但代謝流失的速度也同樣很快，且需要額外仰賴體內庫存的維生素與礦物質才能進行生理轉化。酵母載體則從根本改變了吸收與運作效率：
+                    </p>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5 pt-2">
+                        <div class="bg-[#FAFAFA] border border-gray-200 p-6 rounded-sm space-y-2.5">
+                            <div class="text-xs font-medium text-[#6B8278] tracking-wider">BIO-CHELATION & SLOW RELEASE</div>
+                            <h3 class="text-base font-bold text-[#1a1a1a]">生物螯合與緩釋機制</h3>
+                            <p class="text-sm text-[#333333] leading-[1.85]">
+                                <strong>有機結構保護</strong>：酵母（Saccharomyces cerevisiae）在發酵過程中，會將甘胺酸編織進自身的細胞壁或胜肽鏈中，這種有機結合態能有效抵抗胃酸破壞。
+                            </p>
+                            <p class="text-sm text-[#333333] leading-[1.85]">
+                                <strong>整晚平穩緩釋</strong>：進入腸道後，隨著酵母細胞壁逐步分解，胺基酸會被緩慢釋放，避免血糖或神經系統受到瞬間高濃度的衝擊，維持整晚穩定的血中濃度。
+                            </p>
+                        </div>
+
+                        <div class="bg-[#FAFAFA] border border-gray-200 p-6 rounded-sm space-y-2.5">
+                            <div class="text-xs font-medium text-[#6B8278] tracking-wider">COFACTOR SYNERGY</div>
+                            <h3 class="text-base font-bold text-[#1a1a1a]">自帶「代謝鑰匙」的輔因子協同</h3>
+                            <p class="text-sm text-[#333333] leading-[1.85]">
+                                <strong>B6 與鎂的關鍵角色</strong>：單一胺基酸在體內運作需要「輔酶」，甘胺酸的生理轉化必須仰賴維生素 B6 與礦物質鎂共同參與。
+                            </p>
+                            <p class="text-sm text-[#333333] leading-[1.85]">
+                                <strong>天然酵母全營養矩陣</strong>：酵母本身即天然富含完整 B 群維生素、礦物質與核苷酸，等於自帶「代謝鑰匙」，讓胺基酸在體內的轉化與利用效率最大化。
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 第三章：三大主要健康益處 -->
+                <section class="space-y-5">
+                    <p class="text-xs text-[#6B8278] font-medium tracking-[0.15em] uppercase">
+                        PART 03 / 主要健康益處 (Key Benefits)
+                    </p>
+                    <h2 class="text-xl font-bold text-[#1a1a1a] tracking-wide">
+                        從深層睡眠結構到日間精神與防護的三大核心支持
+                    </h2>
+
+                    <div class="space-y-5 pt-1">
+                        <div class="border-l-2 border-[#6B8278] pl-5 space-y-2">
+                            <h3 class="text-base font-bold text-[#1a1a1a]">
+                                1. 優化睡眠結構（特別是深層慢波睡眠）
+                            </h3>
+                            <p class="text-sm text-[#333333] leading-[1.9]">
+                                這對處於生長發育期的青少年與高壓族群尤為重要。研究顯示，睡前補充甘胺酸能顯著增加<strong>深層慢波睡眠（SWS）</strong>的時間——這不僅是生長激素（HGH）分泌的高峰期，也是大腦清除日間代謝廢物（如 β-類澱粉蛋白）的關鍵時刻。由於睡眠週期完整，隔天醒來較不易出現「睡眠慣性」（起床氣或腦霧），精神更加神清氣爽。
+                            </p>
+                        </div>
+
+                        <div class="border-l-2 border-[#6B8278] pl-5 space-y-2">
+                            <h3 class="text-base font-bold text-[#1a1a1a]">
+                                2. 神經系統的鎮靜與夜間修復
+                            </h3>
+                            <p class="text-sm text-[#333333] leading-[1.9]">
+                                適度降低白天的交感神經活性，協助緊繃的身心從「戰鬥或逃跑」的應激狀態，平順切換到夜間的「休息與消化」副交感神經模式，讓睡眠更深沉安穩。
+                            </p>
+                        </div>
+
+                        <div class="border-l-2 border-[#6B8278] pl-5 space-y-2">
+                            <h3 class="text-base font-bold text-[#1a1a1a]">
+                                3. 腸道黏膜修復與抗氧化免疫支持
+                            </h3>
+                            <p class="text-sm text-[#333333] leading-[1.9]">
+                                甘胺酸是合成膠原蛋白的重要胺基酸，能幫助強化腸壁韌性、維護腸道屏障健康；同時也是體內核心抗氧化劑<strong>穀胱甘肽（Glutathione）</strong>的前驅物，補充足夠原料有助於支持肝臟正常代謝功能，對抗日常氧化壓力。
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 重點總結框 -->
+                <section class="bg-[#F5F5F5] border-l-4 border-[#6B8278] p-7 rounded-sm space-y-3">
+                    <h3 class="text-base font-bold text-[#1a1a1a] tracking-wide">
+                        給家長的黃金睡眠與營養檢核重點
+                    </h3>
+                    <ul class="list-disc pl-5 space-y-1.5 text-sm text-[#333333] leading-[1.9]">
+                        <li><strong>順應核心降溫節律</strong>：睡前避免劇烈運動或過度使用 3C 產品，善用末梢散熱降溫機制幫助大腦進入深層慢波睡眠（SWS）。</li>
+                        <li><strong>選擇緩釋有機酵母型態</strong>：相較於吸收快、流失也快的游離態合成胺基酸，酵母載體的生物螯合結構能提供整晚平穩的濃度支持。</li>
+                        <li><strong>重視輔因子協同</strong>：搭配天然維生素 B6 與礦物質鎂等完整輔酶，讓關鍵胺基酸在夜間發揮最大的修復與成長支持效益。</li>
+                    </ul>
+                </section>
+
+                <!-- 文末官方 LINE 諮詢與檢測導流區塊 -->
+                <section class="pt-6">
+                    <div class="bg-white border border-gray-200 p-8 rounded-sm shadow-sm flex flex-col md:flex-row items-center justify-between gap-8">
+                        <div class="text-center md:text-left max-w-md">
+                            <p class="text-xs text-[#6B8278] font-medium tracking-[0.15em] uppercase mb-2">
+                                NEED PERSONALIZED ADVICE?
+                            </p>
+                            <h3 class="text-lg font-bold text-[#1a1a1a] tracking-wide mb-2">
+                                想為孩子規劃專屬的成長營養與作息策略？
+                            </h3>
+                            <p class="text-sm text-[#333333] font-light leading-[1.9]">
+                                加入官方 LINE 好友（ID: @394kplur），告訴我們孩子的目前年齡、作息習慣與飲食狀況，由專業團隊為您提供一對一科學評估建議。
+                            </p>
+                        </div>
+                        <div class="shrink-0 flex flex-col gap-2.5 w-full md:w-auto min-w-[260px]">
+                            <a href="https://lin.ee/P1Ck99q" target="_blank" rel="noopener noreferrer"
+                               class="px-6 py-3 bg-[#6B8278] hover:bg-[#556960] text-white text-sm font-medium tracking-wider rounded-sm transition text-center">
+                                開啟 LINE 專人諮詢
+                            </a>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                                <a href="../growthdetail.html"
+                                   class="px-4 py-2.5 bg-white hover:bg-gray-50 text-[#1a1a1a] border border-gray-300 text-xs sm:text-sm font-normal tracking-wider rounded-sm transition text-center whitespace-nowrap">
+                                    成長基因檢測
+                                </a>
+                                <a href="https://analyse.cashier.ecpay.com.tw/product/000000001010803" target="_blank" rel="noopener noreferrer"
+                                   class="px-4 py-2.5 bg-white hover:bg-gray-50 text-[#1a1a1a] border border-gray-300 text-xs sm:text-sm font-normal tracking-wider rounded-sm transition text-center whitespace-nowrap">
+                                    成長追蹤血液檢測
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
         </article>
-
-        <!-- 文末行動呼籲區塊 -->
-        <section class="bg-[#F5F5F5] py-16 border-t border-gray-100">
-            <div class="max-w-3xl mx-auto px-6 text-center">
-                <p class="text-xs font-medium text-[#6D8299] tracking-[0.2em] uppercase mb-3">
-                    GENEWELLNESS SLEEP & GROWTH
-                </p>
-                <h3 class="text-xl md:text-2xl font-bold text-[#1a1a1a] tracking-wider leading-relaxed mb-4">
-                    孩子經常晚睡、淺眠或早起精神不佳？<br class="hidden sm:inline" />讓專業團隊為您檢視孩子的作息與營養搭配
-                </h3>
-                <p class="text-sm text-[#333333] font-light leading-[2] max-w-xl mx-auto mb-8">
-                    加入官方 LINE 好友（ID: @394kplur），告訴我們孩子的就寢時間與日常飲食習慣，即可獲得一對一成長營養評估與完整建議。
-                </p>
-                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-                    <a href="https://lin.ee/P1Ck99q" target="_blank" rel="noopener noreferrer"
-                       class="w-full sm:w-auto px-8 py-3.5 bg-[#6B8278] hover:bg-[#556960] text-white text-sm font-medium tracking-wider rounded-sm transition">
-                        立即加入 LINE 一對一成長諮詢
-                    </a>
-                    <a href="../growthdetail.html"
-                       class="w-full sm:w-auto px-8 py-3.5 bg-white hover:bg-gray-50 text-[#1a1a1a] border border-gray-300 text-sm font-normal tracking-wider rounded-sm transition">
-                        了解成長基因與科學檢測
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- 返回列表導覽 -->
-        <div class="max-w-3xl mx-auto px-6 py-8 flex items-center justify-between text-xs text-[#727272] tracking-wider">
-            <a href="../blog.html" class="hover:text-black transition">← 返回所有成長科學文章</a>
-            <a href="#top" class="hover:text-black transition">回到頂部 ↑</a>
-        </div>
     </main>
 
-    <!-- 頁尾 Footer -->
-    <footer class="bg-white border-t border-gray-100 py-10 text-center text-xs text-gray-400 font-light tracking-wider">
-        <div class="max-w-4xl mx-auto px-6 space-y-2">
-            <p class="font-medium text-[#1a1a1a] text-sm">健曜國際有限公司 GeneWellness International Co., Ltd.</p>
-            <p>新北市林口區（經濟部林口新創園 A6 棟）｜客服信箱：sales.genewellness@gmail.com</p>
-            <p class="text-[11px] pt-2">※ 本專欄內容僅供日常營養與健康知識參考，一般食品與營養補充品不具醫療效能，如有特殊生理狀況請諮詢專業醫師或營養師。</p>
-            <p class="pt-2">&copy; 2026 GeneWellness. All Rights Reserved.</p>
-        </div>
-    </footer>
+    <!-- 自動載入全站共用頁尾 -->
+    <div id="footer-placeholder"></div>
 
-    <script>
-        window.addEventListener('scroll', () => {
-            const scrollTop = window.scrollY;
-            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-            const scrollPercent = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
-            document.getElementById('reading-progress').style.width = scrollPercent + '%';
-        });
-    </script>
+    <!-- 全站共用選單與頁尾腳本（位於上一層目錄） -->
+    <script src="../main.js"></script>
 </body>
 </html>
