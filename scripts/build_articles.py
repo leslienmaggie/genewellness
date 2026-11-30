@@ -34,7 +34,12 @@ if os.path.exists(ARTICLES_DIR):
         featured = get_meta("article:featured", "false").lower() == "true"
         highlight_title = get_meta("article:highlightTitle", sub_tag)
         highlight_items_raw = get_meta("article:highlightItems", "")
-        highlight_items = [item.strip() for item in highlight_items_raw.split("|") if item.strip()]
+        # 自動移除 Emoji 與特殊小圖示符號
+        highlight_items = [
+            re.sub(r'[^\w\s\+\-\/\(\)®™、，。：]+', '', item).strip()
+            for item in highlight_items_raw.split("|")
+            if item.strip()
+        ]
 
         articles.append({
             "id": filename.replace(".html", ""),
