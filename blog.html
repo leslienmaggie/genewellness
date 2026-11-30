@@ -1,316 +1,266 @@
 <!DOCTYPE html>
-<html lang="zh-Hant-TW" class="scroll-smooth">
+<html lang="zh-TW">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>成長科學專欄｜健曜國際 GeneWellness 劍橋博士生長團隊</title>
-  <meta name="description" content="成長從來不是單一營養就能達成，而是需要綜合、完整的科學配方。健曜國際專業團隊為家長解析骨骼發育、深層睡眠路徑、全食物酵母載體與分齡營養策略。" />
-  
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  
-  <!-- Google Fonts: Noto Sans TC -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['"Noto Sans TC"', 'sans-serif'],
-          },
-          colors: {
-            morandi: {
-              sage: '#6B8278',       // 鼠尾草綠 (主色)
-              sageDark: '#4F635B',   // 深鼠尾草綠 (Hover)
-              sageLight: '#EBF0ED',  // 淺鼠尾草底色
-              blue: '#6D8299',       // 霧霾藍
-              blueLight: '#EEF2F6',  // 淺霧霾藍底色
-              sand: '#F7F5F0',       // 暖沙背景色
-              sandDark: '#EAE5DC',   // 暖沙邊框色
-              yellow: '#D9C89E',     // 莫蘭迪柔黃點綴
-              yellowLight: '#F9F6EE',
-              charcoal: '#2F3633',   // 柔炭黑文字
-              slate: '#5C6662'       // 次要灰綠文字
-            }
-          }
-        }
-      }
-    }
-  </script>
-  <style>
-    body {
-      background-color: #F7F5F0;
-      color: #2F3633;
-      line-height: 1.75;
-    }
-    .filter-btn.active {
-      background-color: #6B8278;
-      color: #FFFFFF;
-      border-color: #6B8278;
-    }
-  </style>
-</head>
-<body class="antialiased selection:bg-morandi-sage selection:text-white">
-
-  <!-- 導覽列 Header -->
-  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-morandi-sandDark">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <a href="index.html" class="flex items-center space-x-3 group">
-        <img src="健曜國際 Logo.jpg" alt="健曜國際 GeneWellness Logo" class="h-10 w-auto object-contain rounded" />
-      </a>
-
-      <nav class="hidden md:flex items-center space-x-7 text-sm font-medium text-morandi-slate">
-        <a href="index.html" class="hover:text-morandi-sage transition">首頁</a>
-        <a href="growthdetail.html" class="hover:text-morandi-sage transition">成長檢測服務</a>
-        <a href="blog.html" class="text-morandi-sage font-semibold border-b-2 border-morandi-sage pb-0.5">成長科學專欄</a>
-        <a href="company.html" class="hover:text-morandi-sage transition">關於我們</a>
-      </nav>
-
-      <!-- 手機版快速諮詢按鈕 -->
-      <a href="https://lin.ee/P1Ck99q" 
-         target="_blank" rel="noopener noreferrer"
-         class="md:hidden text-xs font-semibold px-3.5 py-1.5 rounded-full bg-morandi-sage text-white shadow-sm">
-        💬 成長諮詢
-      </a>
-    </div>
-  </header>
-
-  <!-- 專欄主視覺 Hero Banner -->
-  <section class="bg-white border-b border-morandi-sandDark relative overflow-hidden">
-    <div class="absolute -right-24 -top-24 w-80 h-80 rounded-full bg-morandi-sageLight/60 pointer-events-none"></div>
-    <div class="absolute -left-16 -bottom-20 w-64 h-64 rounded-full bg-morandi-blueLight/70 pointer-events-none"></div>
-
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-12 sm:py-16 relative z-10 text-center">
-      <span class="inline-flex items-center px-3.5 py-1 rounded-full text-xs font-semibold bg-morandi-sageLight text-morandi-sageDark tracking-wider mb-4">
-        健曜國際 × 劍橋博士生長團隊
-      </span>
-      <h1 class="text-2xl sm:text-4xl font-bold text-morandi-charcoal tracking-tight mb-4">
-        成長科學知識庫
-      </h1>
-      <p class="text-sm sm:text-base text-morandi-slate max-w-2xl mx-auto leading-relaxed">
-        成長從來不是靠單一營養就能達成，而是需要綜合、完整的科學配方與作息協同。<br class="hidden sm:inline" />
-        在這裡，我們用淺顯易懂的實證科學，陪您看懂孩子的發育曲線、深層睡眠與全食物營養吸收關鍵。
-      </p>
-
-      <!-- 動態分類篩選標籤列（由 JavaScript 自動生成） -->
-      <div class="mt-8 flex flex-wrap items-center justify-center gap-2 sm:gap-2.5" id="category-filters"></div>
-    </div>
-  </section>
-
-  <!-- 文章列表主體區（自動由 articles.json 渲染） -->
-  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-10 sm:py-12">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <!-- 載入中提示 -->
-    <div id="loading-state" class="text-center py-12 text-sm text-morandi-slate">
-      正在載入最新成長科學專欄文章...
-    </div>
+    <title>成長科學專欄 | 專業團隊科學知識庫 | 劍橋博士基因檢驗</title>
+    <meta name="description" content="成長從來不是靠單一營養就能達成，而是需要綜合、完整的科學配方。健曜國際專業團隊為家長解析骨骼發育、深層睡眠路徑、全食物酵母載體與分齡營養策略。">
+    <meta name="keywords" content="成長科學專欄, 健曜國際, NDS酵母, 全食物營養, 骨骼發育, 深層睡眠, 協同營養">
 
-    <!-- 置頂精選文章容器 -->
-    <div id="featured-article-container" class="mb-10"></div>
+    <link rel="icon" href="https://www.genewellness.com.tw/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="https://www.genewellness.com.tw/images/og-logo.png" type="image/png">
+    <link rel="apple-touch-icon" href="https://www.genewellness.com.tw/images/og-logo.png">
 
-    <!-- 一般文章卡片網格容器 -->
-    <div id="articles-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    <meta property="og:title" content="成長科學專欄 - 劍橋博士基因檢驗專業團隊">
+    <meta property="og:description" content="成長從來不是靠單一營養就能達成，而是需要綜合、完整的科學配方與作息協同。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.genewellness.com.tw/blog.html">
+    <meta property="og:image" content="https://www.genewellness.com.tw/images/og-logo.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
 
-    <!-- 底部官方 LINE 諮詢導流橫幅 -->
-    <section class="mt-14 bg-white rounded-2xl border border-morandi-sandDark p-7 sm:p-10 shadow-sm relative overflow-hidden">
-      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
-        <div class="text-center md:text-left max-w-xl">
-          <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-morandi-sageLight text-morandi-sageDark mb-3">
-            🌱 健曜國際一對一成長評估
-          </span>
-          <h2 class="text-xl sm:text-2xl font-bold text-morandi-charcoal mb-2.5">
-            每個孩子的成長節奏都獨一無二
-          </h2>
-          <p class="text-sm text-morandi-slate leading-relaxed">
-            不確定孩子目前處於哪個發育階段，或該如何搭配飲食與全食物營養？加入官方 LINE 好友（ID: @394kplur），留下孩子的年齡與目前最在意的狀況，由專業團隊為您提供專屬建議。
-          </p>
-        </div>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap');
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Noto Sans TC', sans-serif; -webkit-font-smoothing: antialiased; color: #1a1a1a; background-color: #ffffff; }
+        
+        /* 全站導覽列通用樣式（與 founder.html 完全一致） */
+        .nav-link { padding: 8px 12px; font-size: 15px; color: #727272; transition: all 0.2s; white-space: nowrap; cursor: pointer; text-decoration: none; }
+        .nav-link:hover { color: #000; }
+        .nav-link.active { background-color: #EBEBEB; color: #1a1a1a; font-weight: 500; border-radius: 4px; }
 
-        <div class="shrink-0 flex flex-col sm:flex-row gap-3 w-full md:w-auto">
-          <a href="https://lin.ee/P1Ck99q" 
-             target="_blank" rel="noopener noreferrer"
-             class="px-6 py-3.5 rounded-xl bg-morandi-sage hover:bg-morandi-sageDark text-white font-semibold text-sm shadow-sm transition text-center">
-            💬 開啟 LINE 專人諮詢 →
-          </a>
-          <a href="growthdetail.html" 
-             class="px-5 py-3.5 rounded-xl bg-morandi-sand hover:bg-morandi-sandDark/60 text-morandi-charcoal font-medium text-sm transition text-center">
-            查看成長檢測方案
-          </a>
-        </div>
-      </div>
-    </section>
+        @media (max-width: 767px) {
+            #mobile-nav-panel { display: none; position: absolute; top: 64px; left: 0; width: 100%; background: white; flex-direction: column; padding: 10px 24px; border-bottom: 1px solid #eee; box-shadow: 0 10px 15px rgba(0,0,0,0.1); z-index: 9999; }
+            #mobile-nav-panel.show { display: flex !important; }
+            .mobile-row { width: 100%; padding: 15px 0; border-bottom: 1px solid #f9f9f9; display: flex; justify-content: space-between; align-items: center; color: #727272; text-decoration: none; }
+            #mobile-sub-box { display: none; flex-direction: column; padding-left: 20px; background: #fafafa; }
+            #mobile-sub-box.active { display: flex; padding-bottom: 10px; }
+            .sub-item { display: block; padding: 12px 0; border-bottom: 1px solid #eee; font-size: 14px; color: #727272; text-decoration: none; }
+        }
 
-  </main>
+        .logo-banner { height: 32px; width: auto; }
+        @media (min-width: 768px) { .logo-banner { height: 35px; } }
 
-  <!-- 頁尾 Footer -->
-  <footer class="bg-white border-t border-morandi-sandDark mt-12 py-10 text-center text-xs text-morandi-slate">
-    <div class="max-w-5xl mx-auto px-4 space-y-2">
-      <p class="font-semibold text-morandi-charcoal text-sm">健曜國際有限公司 GeneWellness International Co., Ltd.</p>
-      <p>新北市林口區（經濟部林口新創園 A6 棟）｜客服信箱：sales.genewellness@gmail.com</p>
-      <p class="text-[11px] text-morandi-slate/80 pt-2">
-        ※ 本專欄內容僅供日常營養與健康知識參考，一般食品與營養補充品不具醫療效能，如有特殊生理狀況請諮詢專業醫師或營養師。
-      </p>
-      <p class="pt-2">&copy; 2026 GeneWellness. All Rights Reserved.</p>
-    </div>
-  </footer>
+        /* 分類篩選按鈕樣式 */
+        .filter-btn.active {
+            background-color: #6B8278;
+            color: #ffffff;
+            border-color: #6B8278;
+        }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen">
+    <!-- 自動載入全站共用導覽列 -->
+    <div id="nav-placeholder"></div>
 
-  <!-- 自動讀取 articles.json 並渲染頁面腳本 -->
-  <script>
-    const CATEGORY_MAP = [
-      { key: 'all', label: '全部文章' },
-      { key: 'synergy', label: '協同營養與骨骼' },
-      { key: 'sleep', label: '深層睡眠科學' },
-      { key: 'nds', label: '全食物酵母原料' },
-      { key: 'vitality', label: '專注體力與保護力' }
-    ];
+    <main class="flex-grow">
+        <!-- 專欄主視覺標題區 -->
+        <section class="max-w-4xl mx-auto px-6 pt-12 pb-10 md:pt-20 md:pb-14 text-center">
+            <p class="text-gray-400 text-xs tracking-[0.2em] uppercase mb-3">
+                SCIENCE KNOWLEDGE BASE / 成長科學知識庫
+            </p>
+            <h1 class="text-2xl md:text-3xl font-bold tracking-wider text-[#1a1a1a] mb-5">
+                成長科學專欄
+            </h1>
+            <p class="text-[#333333] text-sm md:text-base font-light leading-[2] max-w-2xl mx-auto">
+                成長從來不是靠單一營養就能達成，而是需要綜合、完整的科學配方與作息協同。<br class="hidden sm:inline" />
+                我們以實證營養與生理節律為核心，陪您看懂孩子的骨骼發育、深層睡眠與全食物吸收關鍵。
+            </p>
 
-    const CARD_THEME = {
-      synergy: { bg: 'bg-morandi-blueLight/80', badgeText: 'text-morandi-blue', indexText: 'text-morandi-blue/60' },
-      sleep: { bg: 'bg-morandi-blueLight', badgeText: 'text-morandi-blue', indexText: 'text-morandi-blue/60' },
-      nds: { bg: 'bg-morandi-sageLight', badgeText: 'text-morandi-sageDark', indexText: 'text-morandi-sage/60' },
-      vitality: { bg: 'bg-morandi-yellowLight', badgeText: 'text-morandi-charcoal', indexText: 'text-morandi-charcoal/40' }
-    };
+            <!-- 動態分類篩選標籤列（自動讀取 articles.json 生成） -->
+            <div class="mt-8 flex flex-wrap items-center justify-center gap-2.5" id="category-filters"></div>
+        </section>
 
-    let allArticles = [];
-    let currentFilter = 'all';
-
-    async function initBlog() {
-      try {
-        // 加入時間戳避免瀏覽器快取舊的 JSON
-        const response = await fetch(`articles.json?v=${new Date().getTime()}`);
-        if (!response.ok) throw new Error('無法讀取 articles.json');
-        allArticles = await response.json();
-
-        document.getElementById('loading-state').style.display = 'none';
-        renderFilterButtons();
-        renderArticles();
-      } catch (error) {
-        document.getElementById('loading-state').innerHTML = 
-          '文章載入中或尚未建立 articles.json 清單檔，請確認根目錄已上傳 articles.json。';
-        console.error(error);
-      }
-    }
-
-    function renderFilterButtons() {
-      const filterContainer = document.getElementById('category-filters');
-      filterContainer.innerHTML = CATEGORY_MAP.map(cat => {
-        const count = cat.key === 'all' 
-          ? allArticles.length 
-          : allArticles.filter(a => a.category === cat.key).length;
-        const activeClass = currentFilter === cat.key ? 'active' : '';
-        return `
-          <button onclick="setFilter('${cat.key}')" 
-                  class="filter-btn ${activeClass} px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium border border-morandi-sandDark bg-white text-morandi-slate hover:border-morandi-sage transition cursor-pointer">
-            ${cat.label} (${count})
-          </button>
-        `;
-      }).join('');
-    }
-
-    function setFilter(categoryKey) {
-      currentFilter = categoryKey;
-      renderFilterButtons();
-      renderArticles();
-    }
-
-    function renderArticles() {
-      const featuredContainer = document.getElementById('featured-article-container');
-      const gridContainer = document.getElementById('articles-grid');
-
-      const filtered = currentFilter === 'all' 
-        ? allArticles 
-        : allArticles.filter(a => a.category === currentFilter);
-
-      // 找出置頂文章（僅在全部或符合該分類時顯示置頂大卡）
-      const featuredArticle = filtered.find(a => a.featured);
-      const normalArticles = filtered.filter(a => a !== featuredArticle);
-
-      if (featuredArticle) {
-        const highlightGrid = (featuredArticle.highlightItems || []).map((item, idx) => {
-          const boxBg = idx < 2 ? 'bg-morandi-sand' : 'bg-morandi-blueLight';
-          return `<div class="${boxBg} px-2.5 py-1.5 rounded-lg">${item}</div>`;
-        }).join('');
-
-        featuredContainer.innerHTML = `
-          <a href="${featuredArticle.url}" class="group block bg-white rounded-2xl border border-morandi-sandDark shadow-sm hover:shadow-md transition overflow-hidden">
-            <div class="grid grid-cols-1 md:grid-cols-12">
-              <div class="md:col-span-5 bg-gradient-to-br from-morandi-sageLight via-morandi-sand to-morandi-blueLight p-8 flex flex-col justify-between relative overflow-hidden">
-                <div class="flex items-center justify-between">
-                  <span class="px-3 py-1 rounded-full text-xs font-bold bg-morandi-sage text-white tracking-wide">★ 必讀置頂</span>
-                  <span class="text-xs font-semibold text-morandi-sageDark">${featuredArticle.categoryName}</span>
+        <!-- 文章列表區（採用全站一致的 #F5F5F5 淺灰底區塊） -->
+        <section class="bg-[#F5F5F5] py-14 md:py-20 border-t border-gray-100">
+            <div class="max-w-4xl mx-auto px-6">
+                
+                <!-- 載入中提示 -->
+                <div id="loading-state" class="text-center py-12 text-sm text-[#727272] font-light tracking-wider">
+                    正在載入最新成長科學文章...
                 </div>
-                <div class="my-6 bg-white/85 backdrop-blur-sm rounded-xl p-4 border border-white shadow-xs">
-                  <div class="text-[11px] font-bold text-morandi-sage uppercase tracking-wider mb-2">${featuredArticle.highlightBoxTitle || '核心重點速覽'}</div>
-                  <div class="grid grid-cols-2 gap-2 text-xs font-medium text-morandi-charcoal">${highlightGrid}</div>
+
+                <!-- 置頂精選文章容器 -->
+                <div id="featured-article-container" class="mb-10"></div>
+
+                <!-- 一般文章卡片網格容器 -->
+                <div id="articles-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8"></div>
+
+                <!-- 底部官方 LINE 諮詢導流區塊 -->
+                <div class="mt-16 bg-white p-8 md:p-10 border border-gray-200 rounded-sm shadow-sm flex flex-col md:flex-row items-center justify-between gap-6">
+                    <div class="text-center md:text-left max-w-lg">
+                        <p class="text-xs text-[#6B8278] font-medium tracking-[0.15em] uppercase mb-2">
+                            PERSONALIZED CONSULTATION
+                        </p>
+                        <h2 class="text-xl font-bold tracking-wider text-[#1a1a1a] mb-3">
+                            每個孩子的成長節奏都獨一無二
+                        </h2>
+                        <p class="text-sm text-[#333333] font-light leading-[1.9]">
+                            不確定孩子目前處於哪個發育階段，或該如何搭配飲食與全食物營養？加入官方 LINE 好友（ID: @394kplur），留下孩子的年齡與目前最在意的狀況，由專業團隊為您一對一評估。
+                        </p>
+                    </div>
+                    <div class="shrink-0 flex flex-col sm:flex-row gap-3 w-full md:w-auto">
+                        <a href="https://lin.ee/P1Ck99q" target="_blank" rel="noopener noreferrer"
+                           class="px-6 py-3 bg-[#6B8278] hover:bg-[#556960] text-white text-sm font-medium tracking-wider rounded-sm transition text-center">
+                            開啟 LINE 專人諮詢
+                        </a>
+                        <a href="growthdetail.html"
+                           class="px-6 py-3 bg-white hover:bg-gray-50 text-[#1a1a1a] border border-gray-300 text-sm font-normal tracking-wider rounded-sm transition text-center">
+                            了解成長檢測服務
+                        </a>
+                    </div>
                 </div>
-                <div class="text-xs text-morandi-slate">${featuredArticle.readTime}</div>
-              </div>
-              <div class="md:col-span-7 p-6 sm:p-8 flex flex-col justify-between">
-                <div>
-                  <div class="flex items-center space-x-2 text-xs text-morandi-slate mb-2.5">
-                    <span class="font-semibold text-morandi-sageDark">${featuredArticle.subTag || featuredArticle.categoryName}</span>
-                    <span>•</span>
-                    <span>${featuredArticle.date}</span>
-                  </div>
-                  <h2 class="text-xl sm:text-2xl font-bold text-morandi-charcoal group-hover:text-morandi-sage transition leading-snug mb-3">
-                    ${featuredArticle.title}
-                  </h2>
-                  <p class="text-sm text-morandi-slate leading-relaxed mb-5">${featuredArticle.summary}</p>
-                </div>
-                <div class="flex items-center justify-between pt-4 border-t border-morandi-sand">
-                  <span class="text-xs font-medium text-morandi-slate">${featuredArticle.hashtags || ''}</span>
-                  <span class="inline-flex items-center text-sm font-semibold text-morandi-sage group-hover:translate-x-1 transition">
-                    閱讀完整文章 <span class="ml-1">→</span>
-                  </span>
-                </div>
-              </div>
+
             </div>
-          </a>
-        `;
-      } else {
-        featuredContainer.innerHTML = '';
-      }
+        </section>
+    </main>
 
-      gridContainer.innerHTML = normalArticles.map((article, idx) => {
-        const theme = CARD_THEME[article.category] || CARD_THEME.nds;
-        const articleNum = String(idx + (featuredArticle ? 2 : 1)).padStart(2, '0');
-        return `
-          <article class="bg-white rounded-2xl border border-morandi-sandDark shadow-sm hover:shadow-md transition flex flex-col justify-between overflow-hidden">
-            <div>
-              <div class="h-36 ${theme.bg} p-5 flex flex-col justify-between border-b border-morandi-sandDark/50">
-                <div class="flex items-center justify-between">
-                  <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-white ${theme.badgeText}">
-                    ${article.categoryName}
-                  </span>
-                  <span class="text-xs font-bold ${theme.indexText}">ARTICLE ${articleNum}</span>
-                </div>
-                <div class="text-xs font-medium text-morandi-charcoal/80 bg-white/75 rounded-lg px-3 py-2 truncate">
-                  ${article.highlightBoxTitle || article.subTag || article.categoryName}
-                </div>
-              </div>
-              <div class="p-6">
-                <div class="text-xs text-morandi-slate mb-2">${article.date} • ${article.readTime}</div>
-                <h3 class="text-lg font-bold text-morandi-charcoal leading-snug mb-2.5 hover:text-morandi-sage transition">
-                  <a href="${article.url}">${article.title}</a>
-                </h3>
-                <p class="text-sm text-morandi-slate line-clamp-3">${article.summary}</p>
-              </div>
-            </div>
-            <div class="px-6 pb-6 pt-2 flex items-center justify-between">
-              <span class="text-[11px] text-morandi-slate">${article.hashtags || ''}</span>
-              <a href="${article.url}" class="text-xs font-semibold text-morandi-sage hover:text-morandi-sageDark">
-                閱讀全文 →
-              </a>
-            </div>
-          </article>
-        `;
-      }).join('');
-    }
+    <!-- 自動載入全站共用頁尾 -->
+    <div id="footer-placeholder"></div>
 
-    initBlog();
-  </script>
+    <!-- 全站共用選單與頁尾腳本 -->
+    <script src="main.js"></script>
+
+    <!-- 自動讀取 articles.json 並渲染文章卡片 -->
+    <script>
+        const CATEGORY_MAP = [
+            { key: 'all', label: '全部文章' },
+            { key: 'synergy', label: '協同營養與骨骼' },
+            { key: 'sleep', label: '深層睡眠科學' },
+            { key: 'nds', label: '全食物酵母原料' },
+            { key: 'vitality', label: '專注體力與保護力' }
+        ];
+
+        let allArticles = [];
+        let currentFilter = 'all';
+
+        async function initBlog() {
+            try {
+                const response = await fetch(`articles.json?v=${new Date().getTime()}`);
+                if (!response.ok) throw new Error('無法讀取 articles.json');
+                allArticles = await response.json();
+
+                document.getElementById('loading-state').style.display = 'none';
+                renderFilterButtons();
+                renderArticles();
+            } catch (error) {
+                document.getElementById('loading-state').innerHTML = 
+                    '目前尚未建立 articles.json 清單檔，請確認根目錄已設定自動化更新。';
+                console.error(error);
+            }
+        }
+
+        function renderFilterButtons() {
+            const filterContainer = document.getElementById('category-filters');
+            filterContainer.innerHTML = CATEGORY_MAP.map(cat => {
+                const count = cat.key === 'all' 
+                    ? allArticles.length 
+                    : allArticles.filter(a => a.category === cat.key).length;
+                const activeClass = currentFilter === cat.key ? 'active' : '';
+                return `
+                    <button onclick="setFilter('${cat.key}')" 
+                            class="filter-btn ${activeClass} px-4 py-1.5 text-xs md:text-sm font-normal tracking-wider border border-gray-300 bg-white text-[#727272] hover:border-[#6B8278] hover:text-[#1a1a1a] rounded-sm transition cursor-pointer">
+                        ${cat.label} (${count})
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function setFilter(categoryKey) {
+            currentFilter = categoryKey;
+            renderFilterButtons();
+            renderArticles();
+        }
+
+        function renderArticles() {
+            const featuredContainer = document.getElementById('featured-article-container');
+            const gridContainer = document.getElementById('articles-grid');
+
+            const filtered = currentFilter === 'all' 
+                ? allArticles 
+                : allArticles.filter(a => a.category === currentFilter);
+
+            const featuredArticle = filtered.find(a => a.featured);
+            const normalArticles = filtered.filter(a => a !== featuredArticle);
+
+            if (featuredArticle) {
+                const highlightGrid = (featuredArticle.highlightItems || []).map((item, idx) => {
+                    const bgClass = idx < 2 ? 'bg-[#EBF0ED]/70' : 'bg-[#EEF2F6]/80';
+                    return `<div class="${bgClass} px-3 py-2 rounded-sm text-xs text-[#1a1a1a] font-normal tracking-wide">${item}</div>`;
+                }).join('');
+
+                featuredContainer.innerHTML = `
+                    <a href="${featuredArticle.url}" class="group block bg-white border border-gray-200 rounded-sm shadow-sm hover:shadow-md transition overflow-hidden">
+                        <div class="grid grid-cols-1 md:grid-cols-12">
+                            <div class="md:col-span-5 bg-[#FAFAFA] border-b md:border-b-0 md:border-r border-gray-100 p-7 flex flex-col justify-between">
+                                <div class="flex items-center justify-between">
+                                    <span class="px-2.5 py-1 text-[11px] font-medium bg-[#6B8278] text-white tracking-widest uppercase">
+                                        FEATURED / 必讀置頂
+                                    </span>
+                                    <span class="text-xs text-[#727272] tracking-wider">${featuredArticle.categoryName}</span>
+                                </div>
+                                <div class="my-6 bg-white p-4 border border-gray-200 rounded-sm">
+                                    <div class="text-[11px] font-medium text-[#6B8278] tracking-widest uppercase mb-2.5">${featuredArticle.highlightBoxTitle || '核心重點速覽'}</div>
+                                    <div class="grid grid-cols-2 gap-2">${highlightGrid}</div>
+                                </div>
+                                <div class="text-xs text-gray-400 font-light tracking-wider">${featuredArticle.readTime}</div>
+                            </div>
+                            <div class="md:col-span-7 p-7 md:p-9 flex flex-col justify-between">
+                                <div>
+                                    <div class="flex items-center space-x-2 text-xs text-gray-400 tracking-wider mb-3">
+                                        <span class="text-[#6B8278] font-medium">${featuredArticle.subTag || featuredArticle.categoryName}</span>
+                                        <span>•</span>
+                                        <span>${featuredArticle.date}</span>
+                                    </div>
+                                    <h2 class="text-xl md:text-2xl font-bold text-[#1a1a1a] group-hover:text-[#6B8278] transition leading-relaxed tracking-wide mb-4">
+                                        ${featuredArticle.title}
+                                    </h2>
+                                    <p class="text-sm text-[#333333] font-light leading-[2] mb-6">${featuredArticle.summary}</p>
+                                </div>
+                                <div class="flex items-center justify-between pt-4 border-t border-gray-100">
+                                    <span class="text-xs text-gray-400 font-light tracking-wider">${featuredArticle.hashtags || ''}</span>
+                                    <span class="text-xs font-medium text-[#1a1a1a] group-hover:text-[#6B8278] tracking-widest uppercase transition">
+                                        閱讀完整文章 →
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                `;
+            } else {
+                featuredContainer.innerHTML = '';
+            }
+
+            gridContainer.innerHTML = normalArticles.map((article, idx) => {
+                const articleNum = String(idx + (featuredArticle ? 2 : 1)).padStart(2, '0');
+                return `
+                    <article class="bg-white border border-gray-200 rounded-sm shadow-sm hover:shadow-md transition flex flex-col justify-between p-7">
+                        <div>
+                            <div class="flex items-center justify-between pb-4 mb-4 border-b border-gray-100">
+                                <span class="text-xs font-medium text-[#6B8278] tracking-wider">${article.categoryName}</span>
+                                <span class="text-[11px] text-gray-400 tracking-[0.2em] uppercase">NO. ${articleNum}</span>
+                            </div>
+                            <div class="text-xs text-gray-400 font-light tracking-wider mb-2">${article.date} • ${article.readTime}</div>
+                            <h3 class="text-lg font-bold text-[#1a1a1a] leading-relaxed tracking-wide mb-3 hover:text-[#6B8278] transition">
+                                <a href="${article.url}">${article.title}</a>
+                            </h3>
+                            <p class="text-sm text-[#333333] font-light leading-[1.9] mb-6">${article.summary}</p>
+                        </div>
+                        <div class="pt-4 border-t border-gray-100 flex items-center justify-between">
+                            <span class="text-[11px] text-gray-400 font-light">${article.hashtags || ''}</span>
+                            <a href="${article.url}" class="text-xs font-medium text-[#1a1a1a] hover:text-[#6B8278] tracking-wider transition">
+                                閱讀全文 →
+                            </a>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+        }
+
+        initBlog();
+    </script>
 </body>
 </html>
