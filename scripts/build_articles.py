@@ -1,6 +1,5 @@
 import os
 import json
-import re
 from bs4 import BeautifulSoup
 
 ARTICLES_DIR = "articles"
@@ -17,7 +16,6 @@ if os.path.exists(ARTICLES_DIR):
         with open(filepath, "r", encoding="utf-8") as f:
             soup = BeautifulSoup(f.read(), "html.parser")
         
-        # 從 HTML 的 <meta> 與標題自動抓取資訊
         def get_meta(name, default=""):
             tag = soup.find("meta", attrs={"name": name})
             return tag["content"].strip() if tag and tag.get("content") else default
@@ -34,12 +32,7 @@ if os.path.exists(ARTICLES_DIR):
         featured = get_meta("article:featured", "false").lower() == "true"
         highlight_title = get_meta("article:highlightTitle", sub_tag)
         highlight_items_raw = get_meta("article:highlightItems", "")
-        # 自動移除 Emoji 與特殊小圖示符號
-        highlight_items = [
-            re.sub(r'[^\w\s\+\-\/\(\)®™、，。：]+', '', item).strip()
-            for item in highlight_items_raw.split("|")
-            if item.strip()
-        ]
+        highlight_items = [item.strip() for item in highlight_items_raw.split("|") if item.strip()]
 
         articles.append({
             "id": filename.replace(".html", ""),
@@ -57,7 +50,6 @@ if os.path.exists(ARTICLES_DIR):
             "highlightItems": highlight_items
         })
 
-# 依照日期由新到舊自動排序
 articles.sort(key=lambda x: x["date"], reverse=True)
 
 with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
