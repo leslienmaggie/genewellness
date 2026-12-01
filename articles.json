@@ -120,6 +120,26 @@
     ]
   },
   {
+    "id": "adolescent-sleep-needs-and-architecture",
+    "featured": true,
+    "category": "sleep",
+    "categoryName": "睡眠",
+    "subTag": "睡眠結構 × 生理時鐘",
+    "date": "2026.12.01",
+    "readTime": "閱讀時間約 5 分鐘",
+    "title": "青少年睡眠需求與睡眠結構",
+    "summary": "根據美國睡眠醫學會（AASM）建議，13 至 18 歲青少年每天應睡滿 8 至 10 小時。本文深度解析青少年睡眠結構（深層睡眠 N3、REM 快速動眼期、淺層睡眠）比例與生理任務，以及生理時鐘延後、深睡比例下降與假日社交時差等 3 大關鍵判讀。",
+    "hashtags": "#青少年睡眠結構 #深層睡眠與REM #生理時鐘延後",
+    "url": "articles/adolescent-sleep-needs-and-architecture.html",
+    "highlightBoxTitle": "青少年睡眠 4 大核心重點",
+    "highlightItems": [
+      "13～18 歲每日需規律獲得 8～10 小時睡眠",
+      "深層睡眠（15～25%）支持身體修復與生長激素分泌",
+      "REM 睡眠（20～25%）負責記憶整合與情緒調節",
+      "週末起床與平日差距建議控制在 1.5 小時內避免社交時差"
+    ]
+  },
+  {
     "id": "growth_after_peak",
     "featured": true,
     "category": "endocrine",
