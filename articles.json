@@ -120,6 +120,26 @@
     ]
   },
   {
+    "id": "gnrh_treatment",
+    "featured": true,
+    "category": "endocrine",
+    "categoryName": "內分泌",
+    "subTag": "性早熟抑制針 × 停針評估",
+    "date": "2026.12.01",
+    "readTime": "閱讀時間約 6 分鐘",
+    "title": "打了抑制針後身高反而不長了？解析停針時機、男女快速生長期與平均增高幅度",
+    "summary": "孩子施打性早熟抑制針（GnRHa）後身高增速變慢甚至停滯，需要擔心嗎？本文深度解析抑制針延緩骨齡成熟的作用原理、男女生快速生長期表現、個別化停針評估標準，以及臨床實證的平均成人身高增益幅度。",
+    "hashtags": "#抑制針停針時機 #快速生長期 #性早熟治療",
+    "url": "articles/gnrh_treatment.html",
+    "highlightBoxTitle": "抑制針治療 4 大檢核重點",
+    "highlightItems": [
+      "打針後長慢常是預期中的現象",
+      "骨齡是輔助工具，不是停針開關",
+      "女生單獨治療平均成人身高增益約 2.5～3.3 公分",
+      "治療目標應與醫師共同設定"
+    ]
+  },
+  {
     "id": "growth_hormone",
     "featured": true,
     "category": "endocrine",
