@@ -120,6 +120,26 @@
     ]
   },
   {
+    "id": "growth_after_peak",
+    "featured": true,
+    "category": "endocrine",
+    "categoryName": "內分泌",
+    "subTag": "生長板閉合 × 最後衝刺",
+    "date": "2026.12.01",
+    "readTime": "閱讀時間約 6 分鐘",
+    "title": "長高速度變慢了怎麼辦？把握生長板閉合前的最後階段",
+    "summary": "孩子過了青春期快速生長期、一年只長 1～2 公分，代表生長板已經關了嗎？本文解析長高減速的正常生理轉變、如何透過年成長量與骨齡檢查判斷剩餘空間，以及最後衝刺期的飲食、睡眠、運動與避坑關鍵。",
+    "hashtags": "#長高速度變慢 #生長板閉合前 #骨齡檢查",
+    "url": "articles/growth_after_peak.html",
+    "highlightBoxTitle": "生長板閉合前 4 大關鍵",
+    "highlightItems": [
+      "長高變慢不等於生長板已閉合，應看連續 6 個月趨勢",
+      "先拍左手掌 X 光骨齡檢查確認剩餘空間",
+      "落實足量蛋白質、減糖、11 點前睡滿 8～10 小時與彈跳伸展",
+      "避開轉骨偏方、不自行施打生長激素、不依賴單一方法"
+    ]
+  },
+  {
     "id": "puberty_nutrition",
     "featured": true,
     "category": "nutrition",
