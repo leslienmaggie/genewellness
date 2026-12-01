@@ -120,6 +120,26 @@
     ]
   },
   {
+    "id": "puberty_nutrition",
+    "featured": true,
+    "category": "nutrition",
+    "categoryName": "營養代謝",
+    "subTag": "快速生長期 × 營養關鍵",
+    "date": "2026.12.01",
+    "readTime": "閱讀時間約 6 分鐘",
+    "title": "青春期快速生長期怎麼吃？一年抽高 7～10 公分時，細胞增殖、抗氧化與關鍵營養解析",
+    "summary": "孩子進入青春期快速生長期、一年抽高 7～10 公分時，需要特別補充抗氧化劑嗎？本文解析高速細胞增殖下的抗氧化平衡，以及蛋白質、鋅、鈣、維生素 D 與鐵質等五大關鍵營養需求與補給原則。",
+    "hashtags": "#快速生長期營養 #細胞增殖與抗氧化 #青春期五大營養",
+    "url": "articles/puberty_nutrition.html",
+    "highlightBoxTitle": "快速生長期營養 4 大核心重點",
+    "highlightItems": [
+      "高代謝需天然蔬果植化素而非高劑量抗氧化膠囊",
+      "蛋白質、鋅、鈣、維生素 D 為骨骼與組織建造四大原料",
+      "別忽略青春期血容量增加與初經帶來的鐵質缺口",
+      "原型食物優先，有成長疑慮先評估檢測再精準補充"
+    ]
+  },
+  {
     "id": "gnrh_treatment",
     "featured": true,
     "category": "endocrine",
