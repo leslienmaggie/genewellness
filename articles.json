@@ -120,6 +120,26 @@
     ]
   },
   {
+    "id": "sleep_and_ecercise",
+    "featured": true,
+    "category": "sleep",
+    "categoryName": "睡眠",
+    "subTag": "運動恢復 × 穿戴追蹤",
+    "date": "2026.12.01",
+    "readTime": "閱讀時間約 6 分鐘",
+    "title": "運動量越大越能長高？破解「高運動量卻睡不好」的成長盲點",
+    "summary": "白天讓孩子多跑多跳、操得累一點，晚上就會睡得更好、長得更高嗎？本文透過穿戴裝置長期趨勢數據，解析高強度運動干擾睡眠的三大原因、如何看懂夜間靜息心率與 HRV 修復指標，以及最大化運動與睡眠效益的 3 個實戰策略。",
+    "hashtags": "#運動與睡眠平衡 #穿戴裝置HRV #高強度運動截止線",
+    "url": "articles/sleep_and_ecercise.html",
+    "highlightBoxTitle": "運動與睡眠恢復 4 大關鍵",
+    "highlightItems": [
+      "運動後交感神經過度興奮或恢復不足會干擾深睡",
+      "以 2 至 4 週觀察夜間靜息心率、HRV 與白天精神趨勢",
+      "高強度運動盡量在睡前 3 至 4 小時完成並安排緩和",
+      "採高強度訓練日與低強度恢復日交替，守住充足總睡眠"
+    ]
+  },
+  {
     "id": "adolescent-sleep-needs-and-architecture",
     "featured": true,
     "category": "sleep",
